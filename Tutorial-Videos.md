@@ -5,6 +5,4 @@ Test an embeded Video
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/72M5J4A2iZQ/0.jpg)](http://www.youtube.com/watch?v=72M5J4A2iZQ "Video Title")
 
 Drag Drop Local
-
-https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-4191-ac74-545b3d356705
   
