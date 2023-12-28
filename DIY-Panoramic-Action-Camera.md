@@ -1,1 +1,73 @@
-Reolink Duo 2 Action Camera Purchase and DIY
+# Shopping List for Your Own Panoramic Action Camera
+
+Repurpose the Reolink CCTV camera for sports in 4K MP4.
+
+## Equipment List:
+
+1. **REOLINK 4K DUO 2 POE**
+   - [Amazon Link](https://www.amazon.com/gp/product/B0B2P9RL53/)
+
+2. **Power Bank 12V**
+   - [Amazon Link](https://www.amazon.com/gp/product/B00ME3ZH7C/)
+
+3. **DC 12V Cable 20ft**
+   - [Amazon Link](https://www.amazon.com/gp/product/B09BTMDQNR/)
+
+4. **DC Connector**
+   - [Amazon Link](https://www.amazon.com/gp/product/B07GKMYPJD/)
+
+5. **Carry Case**
+   - [Amazon Link](https://www.amazon.com/gp/product/B01M2YS8K6/)
+
+Make sure to check the specifications and compatibility of each item before making a purchase. Enjoy capturing your sports adventures in stunning 4K!
+
+# Configuring Your Reolink for Action SD Recording Mode
+
+Follow these steps to set up your Reolink camera for optimal action SD recording:
+
+1. **Audio Recording:**
+   - Enable audio recording in the camera settings.
+
+2. **Camera Recording Schedule:**
+   - Set up a recording schedule for your camera.
+
+3. **Alarm Detection:**
+   - Disable all alarm detection settings (refer to the provided picture).
+
+4. **Schedule:**
+   - Enable the recording schedule (refer to the provided picture).
+
+5. **Display Settings:**
+   - Disable watermark.
+   - Position the camera name at the top left.
+   - Display date and time at the top right.
+
+6. **Prepare SD Card:**
+   - Ensure your SD card is properly inserted.
+
+7. **Mac Disk Utility Format:**
+   - Format the SD card using Mac Disk Utility with the "FAT" file system.
+
+8. **Use with Litemoment:**
+   - Ensure compatibility with Litemoment.
+
+9. **Boot Time:**
+   - Set the boot time to at least 16 seconds.
+
+10. **Optional: Use Audio Message:**
+   - Utilize the audio message feature for accurate time synchronization.
+
+11. **File Naming Convention:**
+   - All recorded files should start with "RecS" to distinguish them as non-4K files.
+
+12. **Name Your SD Card:**
+   - Assign a name to your SD card.
+   - Create a camera with the type "reolink."
+
+Ensure you review the provided pictures for accurate configuration. Following these steps will optimize your Reolink camera for action SD recording.
+
+![Screenshot_20231026_211318_Reolink](https://github.com/litemoment/litemoment-scripts/assets/1862669/9fe9cd35-7b9c-4a73-9c76-10d307e00d03)
+
+![Screenshot_20231026_205628_Reolink](https://github.com/litemoment/litemoment-scripts/assets/1862669/26c4141e-8bfe-41be-a56a-9b6d22c2b473)
+
+![Screenshot_20231026_205619_Reolink](https://github.com/litemoment/litemoment-scripts/assets/1862669/e34e9012-9ad9-4b35-aa3a-f70b9c4ec196)
