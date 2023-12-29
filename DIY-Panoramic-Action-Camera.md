@@ -12,9 +12,11 @@ Repurpose the Reolink CCTV camera for sports in 4K MP4.
 
 3. **DC 12V Cable 20ft**
    - [Amazon Link](https://www.amazon.com/gp/product/B09BTMDQNR/)
+   - [Amazon Link](https://www.amazon.com/gp/product/B089SQFCBW/)
 
 4. **DC Connector**
-   - [Amazon Link](https://www.amazon.com/gp/product/B07GKMYPJD/)
+   - [Amazon Link](https://www.amazon.com/gp/product/B081ZGSKYX/)
+   - [Amazon Link](https://www.amazon.com/gp/product/B09573KNGW/)
 
 5. **Carry Case**
    - [Amazon Link](https://www.amazon.com/gp/product/B01M2YS8K6/)
