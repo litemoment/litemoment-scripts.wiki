@@ -1,8 +1,6 @@
+Repurpose the Reolink CCTV camera for sports recording in 4K
+
 # Shopping List for Your Own Panoramic Action Camera
-
-Repurpose the Reolink CCTV camera for sports in 4K MP4.
-
-## Equipment List:
 
 1. **REOLINK 4K DUO 2 POE**
    - [Amazon Link](https://www.amazon.com/gp/product/B0B2P9RL53/)
