@@ -3,13 +3,21 @@
 ## Lite Button Clicker
    - [Sync Lites](https://www.youtube.com/watch?v=5E7Kuq2Ddmg)
 
-
 ## Reolink Panoramic Camera
-
+   - [Record Time Soundwave](https://youtu.be/1Y0nn4l52oE)
+   - [Sync Time from Soundwave](https://youtu.be/eIICuadalN4)
 
 ## Prepare SD Card
+   - [FAT Format SD Card](https://youtu.be/sKqXOyvo9Lc)
+   - [Rename SD Card for GoPro](https://youtu.be/rlrpLLpWtig)
+   - [Rename SD Card for Reolink](https://youtu.be/yDTJHc-yyBU)
+
+## Use SD Card
+   - [Change SD Card for GoPro](https://youtu.be/ytDlG6aYnz4)
+   - [Add Reolink SD Card](https://youtu.be/jhTeQq_4ajs)
 
 
+***
 
 Test an embeded Video
 
