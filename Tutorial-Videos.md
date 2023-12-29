@@ -1,6 +1,6 @@
 # Howto Videos Page
 
-## Lite Button Clicker
+## Lite Button Clicker Sync to App
    - [Sync Lites](https://www.youtube.com/watch?v=5E7Kuq2Ddmg)
 
 ## Reolink Panoramic Camera
@@ -12,7 +12,7 @@
    - [Rename SD Card for GoPro](https://youtu.be/rlrpLLpWtig)
    - [Rename SD Card for Reolink](https://youtu.be/yDTJHc-yyBU)
 
-## Use SD Card
+## Use SD Card with Litemoment Desktop Software
    - [Change SD Card for GoPro](https://youtu.be/ytDlG6aYnz4)
    - [Add Reolink SD Card](https://youtu.be/jhTeQq_4ajs)
 
