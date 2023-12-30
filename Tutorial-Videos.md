@@ -9,6 +9,8 @@
    - [Record Time Soundwave](https://youtu.be/1Y0nn4l52oE)
    - [Sync Time from Soundwave](https://youtu.be/eIICuadalN4)
 
+https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-4191-ac74-545b3d356705
+
 ## GoPro Camera
    - [Rename SD Card for GoPro](https://youtu.be/rlrpLLpWtig)
    - [New Project for GoPro](https://youtu.be/PvnCJXHKw7E)
@@ -39,6 +41,5 @@ Intro Video
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/COTMa7XXXzc/0.jpg)](http://www.youtube.com/watch?v=COTMa7XXXzc "Video Title")
 
-When prepare SD Card for Reolink Camera, Use FAT file system
 
-https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-4191-ac74-545b3d356705
+
