@@ -4,18 +4,29 @@
    - [Sync Lites](https://www.youtube.com/watch?v=5E7Kuq2Ddmg)
 
 ## Reolink Panoramic Camera
+   - [Reolink requires FAT Format SD Card](https://youtu.be/sKqXOyvo9Lc)
+   - [Rename SD Card for Reolink](https://youtu.be/yDTJHc-yyBU)
    - [Record Time Soundwave](https://youtu.be/1Y0nn4l52oE)
    - [Sync Time from Soundwave](https://youtu.be/eIICuadalN4)
 
-## Prepare SD Card
-   - [FAT Format SD Card](https://youtu.be/sKqXOyvo9Lc)
+## GoPro Camera
    - [Rename SD Card for GoPro](https://youtu.be/rlrpLLpWtig)
-   - [Rename SD Card for Reolink](https://youtu.be/yDTJHc-yyBU)
+   - [New Project for GoPro](https://youtu.be/PvnCJXHKw7E)
+
+## dji Camera
+   - [Record Time Soundwave on dji action 2](https://youtu.be/0QGA3F0Hfek)
+
+## veo 2 camera 
+   - [Record Time Soundwave on veo 2](https://youtu.be/OohojuvtQ5M)
+   - [New Project veo video as local file](https://youtu.be/cLFxgSzPcD0)
+   - [Adjust veo video to accurate time](https://youtu.be/TQLJ6j8FdIw)
 
 ## Use SD Card with Litemoment Desktop Software
    - [Change SD Card for GoPro](https://youtu.be/ytDlG6aYnz4)
    - [Add Reolink SD Card](https://youtu.be/jhTeQq_4ajs)
 
+## Litemoment Desktop Software
+   - [Drag Drop Montage](https://youtu.be/TLEwYg-VhA4)
 
 ***
 
