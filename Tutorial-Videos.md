@@ -26,7 +26,12 @@
    - [Add Reolink SD Card](https://youtu.be/jhTeQq_4ajs)
 
 ## Litemoment Desktop Software
-   - [Drag Drop Montage](https://youtu.be/TLEwYg-VhA4)
+   - [Software Installation]()
+   - [Login Account And Sync Cloud Lites]()
+   - [Switch Edit Modes]()
+   - [Highlight and Tags Edit]()
+   - [Quick Trim And Montage]()
+   - [Slomo Montage](https://youtu.be/TLEwYg-VhA4)
 
 ***
 
