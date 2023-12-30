@@ -29,7 +29,7 @@
    - [Software Installation]()
    - [Login Account And Sync Cloud Lites]()
    - [Switch Edit Modes]()
-   - [Highlight and Tags Edit]()
+   - [Highlight and Tags Edit](https://youtu.be/ViHX5sFiR8c)
    - [Quick Trim And Montage]()
    - [Slomo Montage](https://youtu.be/TLEwYg-VhA4)
 
