@@ -1,4 +1,10 @@
-# Howto Videos Page
+# Intro Video
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/COTMa7XXXzc/0.jpg)](http://www.youtube.com/watch?v=COTMa7XXXzc "Video Title")
+
+***
+
+# Howto Videos
 
 ## Lite Button Clicker Sync to App
    - [Sync Lites](https://www.youtube.com/watch?v=5E7Kuq2Ddmg)
@@ -34,12 +40,3 @@ https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-41
    - [Highlight and Tags Edit](https://youtu.be/ViHX5sFiR8c)
    - [Quick Trim And Montage]()
    - [Slomo Montage](https://youtu.be/TLEwYg-VhA4)
-
-***
-
-Intro Video
-
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/COTMa7XXXzc/0.jpg)](http://www.youtube.com/watch?v=COTMa7XXXzc "Video Title")
-
-
-
