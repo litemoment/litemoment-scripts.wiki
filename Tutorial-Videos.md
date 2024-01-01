@@ -34,9 +34,9 @@ https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-41
    - [Add Reolink SD Card](https://youtu.be/jhTeQq_4ajs)
 
 ## Litemoment Desktop Software
-   - [Software Installation]()
-   - [Login Account And Sync Cloud Lites]()
-   - [Switch Edit Modes]()
+   - [Software Installation](https://youtu.be/gHZwjipQ7Ug)
+   - [Login Account And Sync Cloud Lites](https://youtu.be/DrK790Mf-Tw)
+   - [Switch Edit Modes](https://youtu.be/eh49HIrDp-E)
    - [Highlight and Tags Edit](https://youtu.be/ViHX5sFiR8c)
-   - [Quick Trim And Montage]()
+   - [Quick Trim And Montage](https://youtu.be/eeVYnAJMb0E)
    - [Slomo Montage](https://youtu.be/TLEwYg-VhA4)
