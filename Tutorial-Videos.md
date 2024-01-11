@@ -12,8 +12,8 @@
 ## Reolink Panoramic Camera
    - [Reolink requires FAT Format SD Card](https://youtu.be/sKqXOyvo9Lc)
    - [Rename SD Card for Reolink](https://youtu.be/yDTJHc-yyBU)
-   - [Record Time Soundwave](https://youtu.be/1Y0nn4l52oE)
-   - [Sync Time from Soundwave](https://youtu.be/eIICuadalN4)
+   - [Record Audio Time](https://youtu.be/DPde85elbIo)
+   - [Sync Audio Time](https://youtu.be/w5t0ZEW4Z0I)
 
 https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-4191-ac74-545b3d356705
 
