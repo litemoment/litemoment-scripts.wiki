@@ -13,8 +13,8 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
    - [Amazon Link](https://www.amazon.com/gp/product/B09BTMDQNR/)
 
 4. **DC Connector**
-   - [Amazon Link](https://www.amazon.com/gp/product/B081ZGSKYX/)
-   - [Amazon Link](https://www.amazon.com/gp/product/B09573KNGW/)
+   - [Amazon Link Coupler](https://www.amazon.com/gp/product/B081ZGSKYX/)
+   - [Amazon Link 90 Degree Coupler](https://www.amazon.com/gp/product/B09573KNGW/)
 
 5. **Carry Case**
    - [Amazon Link](https://www.amazon.com/gp/product/B01M2YS8K6/)
