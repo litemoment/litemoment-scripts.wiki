@@ -47,8 +47,8 @@ https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-41
    - [Sync Time by Screen Clock](https://youtu.be/8LWt7d13LvU)
 
 ## Litemoment Mobile App
-   - [App Play Audio Time and Show Screen Clock](https://youtube.com/shorts/Qrf3gmAp0Yw?feature=share)
-   - [Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
+   - [Action Camera Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
    - [Sun icon - Quick Trim Highlights](https://youtu.be/CpqWwkGFoWk)
    - [Moon icon - Quick Highlights Compilation](https://youtu.be/MEMM-XNF0eY)
    - [Scan QR Sync to Desktop](https://youtube.com/shorts/Cd48jQBnl2g?feature=share)
+   - [App Play Audio Time and Show Screen Clock](https://youtube.com/shorts/Qrf3gmAp0Yw?feature=share)
