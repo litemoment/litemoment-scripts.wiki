@@ -19,6 +19,12 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
 5. **Carry Case**
    - [Amazon Link](https://www.amazon.com/gp/product/B01M2YS8K6/)
 
+6. **Tripod**
+   - [Amazon Link](https://www.amazon.com/gp/product/B06XGLP733/)
+
+7. **SD Card**
+   - [Amazon Link](https://www.amazon.com/gp/product/B0C1PT9XXS/)
+
 Make sure to check the specifications and compatibility of each item before making a purchase. Enjoy capturing your sports adventures in stunning 4K!
 
 # Configuring Your Reolink for Action SD Recording Mode
