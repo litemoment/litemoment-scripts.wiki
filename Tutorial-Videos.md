@@ -43,3 +43,10 @@ https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-41
    - [Slomo Montage](https://youtu.be/MvvoDO6mL2o)
    - [Open Local Video](https://youtu.be/k1GoDr8RMVI)
    - [Sync Time by Screen Clock](https://youtu.be/8LWt7d13LvU)
+
+## Litemoment Mobile App
+   - [App Play Audio Time and Show Screen Clock]()
+   - [Long Recording and Click Lites Button]()
+   - [Sun icon - Quick Trim Highlights]()
+   - [Moon icon - Quick Highlights Compilation]()
+   - [Scan QR Sync to Desktop]()
