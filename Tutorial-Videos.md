@@ -2,6 +2,8 @@
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/COTMa7XXXzc/0.jpg)](http://www.youtube.com/watch?v=COTMa7XXXzc "Video Title")
 
+<img width="889" alt="litemoment-features" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/f4e6a8fc-467d-48b5-b7db-c6b66ee8f5e0">
+
 ***
 
 # Howto Videos
@@ -45,8 +47,8 @@ https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-41
    - [Sync Time by Screen Clock](https://youtu.be/8LWt7d13LvU)
 
 ## Litemoment Mobile App
-   - [App Play Audio Time and Show Screen Clock]()
-   - [Long Recording and Click Lites Button]()
-   - [Sun icon - Quick Trim Highlights]()
-   - [Moon icon - Quick Highlights Compilation]()
-   - [Scan QR Sync to Desktop]()
+   - [App Play Audio Time and Show Screen Clock](https://youtube.com/shorts/Qrf3gmAp0Yw?feature=share)
+   - [Long Recording and Click Lites Button](https://youtu.be/72SfqnfZ5Z0)
+   - [Sun icon - Quick Trim Highlights](https://youtu.be/SQpZydm1Y9Y)
+   - [Moon icon - Quick Highlights Compilation](https://youtu.be/jfMnwzjF1d4)
+   - [Scan QR Sync to Desktop](https://youtube.com/shorts/Cd48jQBnl2g?feature=share)
