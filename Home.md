@@ -1,5 +1,9 @@
 # Welcome to the litemoment howto wiki!
 
+# Check list for good video
+* **Use >13feet (4 meters) tripod**
+* **Avoid back light**
+* **Avoid dim light (Litemoment free desktop software can enhance brightness)**
 
 ***
 # Intro Video
