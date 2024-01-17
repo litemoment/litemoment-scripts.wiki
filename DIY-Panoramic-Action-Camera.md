@@ -1,10 +1,5 @@
 Repurpose the Reolink CCTV camera for sports recording in 4K
 
-# Check list for good video
-* **Use >13feet (4 meters) tripod**
-* **Avoid back light**
-* **Avoid dim light (Litemoment free desktop software can enhance brightness)**
-
 # Shopping List for Your Own Panoramic Action Camera
 
 1. **REOLINK 4K DUO 2 POE**
