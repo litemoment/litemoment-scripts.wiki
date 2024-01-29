@@ -39,6 +39,13 @@ https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-41
    - [Open Local Video](https://youtu.be/k1GoDr8RMVI)
    - [Sync Time by Screen Clock](https://youtu.be/8LWt7d13LvU)
 
+## Litemoment Desktop for m1/m2 requires rosetta
+<img width="837" alt="Screenshot 2024-01-29 at 1 19 43 PM" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/f3246f00-823f-4055-86c4-bdecd5e1d6bc">
+
+```
+/usr/sbin/softwareupdate --install-rosetta --agree-to-license
+```
+
 ## Litemoment Mobile App
    - [Action Camera Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
    - [Sun icon - Quick Trim Highlights](https://youtu.be/CpqWwkGFoWk)
