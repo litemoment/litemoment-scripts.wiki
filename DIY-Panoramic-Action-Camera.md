@@ -48,16 +48,20 @@ Follow these steps to set up your Reolink camera for optimal action SD recording
    - Position the camera name at the top left.
    - Display date and time at the top right.
 
-6. **Mac Disk Utility Format:**
+6. **Image Settings(improvement for dim light recording):**
+   - increase 10-20% brightness
+   - increase 10-20% contrast
+
+7. **Mac Disk Utility Format:**
    - Format the SD card using Mac Disk Utility with the "FAT" file system.
 
-7. **Prepare SD Card:**
+8. **Prepare SD Card:**
    - Ensure your SD card is properly inserted.
 
-8. **Boot Time:**
+9. **Boot Time:**
    - Reolink boot time is about 15 seconds.
 
-9. **Name Your SD Card:**
+10. **Name Your SD Card:**
    - Assign a name to your SD card.
    - Create a camera with the type "reolink"
    - More details in video tutorial
@@ -69,3 +73,7 @@ Ensure you review the provided pictures for accurate configuration. Following th
 ![Screenshot_20231026_205628_Reolink](https://github.com/litemoment/litemoment-scripts/assets/1862669/26c4141e-8bfe-41be-a56a-9b6d22c2b473)
 
 ![Screenshot_20231026_205619_Reolink](https://github.com/litemoment/litemoment-scripts/assets/1862669/e34e9012-9ad9-4b35-aa3a-f70b9c4ec196)
+
+![WechatIMG94](https://github.com/litemoment/litemoment-scripts/assets/1862669/93249cae-3aba-4db2-91f4-03008b1b11b4)
+
+
