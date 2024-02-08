@@ -8,4 +8,4 @@ Supported devices to mark highlight on timeline in real time
 ## webapp.litemoment.com (Free web service)
 
 
-## Flic 2 (3rd party iot hardware)
+## Flic 2 (3rd party iot hardware, $)
