@@ -37,7 +37,7 @@ https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-41
    - [Quick Multiple Lites Montage](https://youtu.be/_BDfAwmunNU)
    - [Slomo Montage](https://youtu.be/MvvoDO6mL2o)
    - [Open Local Video](https://youtu.be/k1GoDr8RMVI)
-   - [Sync Time by Screen Clock](https://youtu.be/8LWt7d13LvU)
+   - [Sync Time by Screen Clock](https://youtu.be/hoa-aiBhIgU)
 
 ## Litemoment Desktop for m1/m2 requires rosetta
 <img width="837" alt="Screenshot 2024-01-29 at 1 19 43 PM" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/f3246f00-823f-4055-86c4-bdecd5e1d6bc">
