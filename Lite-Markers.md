@@ -14,6 +14,9 @@ When recording with REOCAM, Phone recording is optional, you can just use phone 
 ## litemoment watch party(Phone App)
 
 
+## Termux Widget
+
+
 ## Flic 2 (3rd party iot hardware, $)
 Flic Smart Button Official Website: [www.flic.io](http://www.flic.io/)
 
