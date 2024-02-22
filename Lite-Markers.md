@@ -12,7 +12,7 @@ When recording with REOCAM, Phone recording is optional, you can just use phone 
    - [webapp howto](https://www.youtube.com/watch?v=GRSLn9p5Zzw)
 
 ## litemoment watch party (Phone App, Free)
-   - [App-Lite Markers howto](https://www.youtube.com/watch?v=)
+   - [App-Lite Markers howto](https://www.youtube.com/watch?v=M1ahCQhQEo0)
 
 ## Termux Widget (Phone Widget, Free)
 
