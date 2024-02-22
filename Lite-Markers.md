@@ -9,10 +9,10 @@ Supported devices to mark highlight on timeline in real time
 When recording with REOCAM, Phone recording is optional, you can just use phone for lites upload.
 
 ## webapp.litemoment.com (Web Service, Free)
-
+   - [webapp howto](https://www.youtube.com/watch?v=)
 
 ## litemoment watch party (Phone App, Free)
-
+   - [App-Lite Markers howto](https://www.youtube.com/watch?v=)
 
 ## Termux Widget (Phone Widget, Free)
 
