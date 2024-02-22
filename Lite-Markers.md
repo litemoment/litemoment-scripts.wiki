@@ -42,3 +42,11 @@ You can use LITE,VAR,HADD types for single click, double click and hold Flic 2 a
 
 ![Screenshot_20230313-111700](https://github.com/litemoment/litemoment-scripts/assets/1862669/86218dd1-7bdd-4a9b-bc2c-2da662e93f7b)
 
+
+## Bluetooth Remote Shutter
+
+Litemoment Watch Party (Phone App) supports highlight marking filming with generic Bluetooth remote shutters. Such Bluetooth remote control device are very affordable, making them suitable for coaches or parents who watch and record games simultaneously. Please pair the button with the iPhone before using. Choose your desired perspective and record using our app. It's recommended to place the phone on a tripod for stable recording throughout the game. When a moment you wish to save occurs, press the Bluetooth remote control button. A prompt will appear on the screen, indicating a successful mark.
+![WechatIMG71](https://github.com/litemoment/litemoment-scripts/assets/1862669/4b506e6b-cacc-40cf-85a0-e13e154d314c)
+![IMG_0142](https://github.com/litemoment/litemoment-scripts/assets/1862669/a7cd6933-980c-4835-9525-9810f0f8336b)
+
+
