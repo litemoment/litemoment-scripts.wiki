@@ -25,6 +25,10 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
 7. **SD Card**
    - [Amazon Link](https://www.amazon.com/gp/product/B0C1PT9XXS/)
 
+8. **(Optional) Android REOCAM time sync - Type C to Ethernet Adapter**
+   - [Amazon Link](https://www.amazon.com/gp/product/B0C3GHBLB6/)
+
+
 Make sure to check the specifications and compatibility of each item before making a purchase. Enjoy capturing your sports adventures in stunning 4K!
 
 # Configuring Your Reolink for Action SD Recording Mode
