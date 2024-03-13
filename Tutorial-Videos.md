@@ -5,6 +5,7 @@
    - [Sync Lites](https://www.youtube.com/watch?v=5E7Kuq2Ddmg)
 
 ## Reolink Panoramic Camera: REOCAM
+   - [Set Camera Time](https://youtu.be/QGvY1PaJ9WU)
    - [Reolink requires FAT Format SD Card](https://youtu.be/kmhtmoG31_s)
    - [Rename SD Card and New Project for REOCAM](https://youtu.be/mJUMgQ-0Ie8)
    - [Record Audio Time](https://youtu.be/DPde85elbIo)
@@ -38,6 +39,7 @@ https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-41
    - [Slomo Montage](https://youtu.be/MvvoDO6mL2o)
    - [Open Local Video](https://youtu.be/k1GoDr8RMVI)
    - [Sync Time by Screen Clock](https://youtu.be/hoa-aiBhIgU)
+   - [Ken Burns Effect by hand](https://youtu.be/IEv6Ekojj8g)
 
 ## Litemoment Desktop for m1/m2 requires rosetta
 <img width="837" alt="Screenshot 2024-01-29 at 1 19 43 PM" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/f3246f00-823f-4055-86c4-bdecd5e1d6bc">
