@@ -1,6 +1,11 @@
 
 # Howto Videos
 
+## AI
+   - [AI full game video for REOCAM](https://youtu.be/gRmlKLnuJu8)
+   - [AI short highlight video for REOCAM](https://youtu.be/2vSsi-AMGPc)
+   - [Reset Cache for disk space](https://youtu.be/3ObshCb1o4s)
+
 ## Lite Button Clicker Sync to App
    - [Sync Lites](https://www.youtube.com/watch?v=5E7Kuq2Ddmg)
 
