@@ -49,7 +49,7 @@ Follow these steps to set up your Reolink camera for optimal action SD recording
 
 5. **Display Settings:**
    - Disable watermark.
-   - Position the camera name at the top left.
+   - Position the camera name at the top left (Default name: litemoment-REOCAM).
    - Display date and time at the top right.
 
 6. **Image Settings(improvement for dim light recording):**
