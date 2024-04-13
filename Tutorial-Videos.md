@@ -59,3 +59,4 @@ https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-41
    - [Moon icon - Quick Highlights Compilation](https://youtu.be/MEMM-XNF0eY)
    - [Scan QR Sync to Desktop](https://youtube.com/shorts/Cd48jQBnl2g?feature=share)
    - [App Play Audio Time and Show Screen Clock](https://youtube.com/shorts/Qrf3gmAp0Yw?feature=share)
+   - [YouTube 4k and pinch zoom to view details](https://www.youtube.com/watch?v=6iGJ1UGkrvk?feature=share)
