@@ -1,9 +1,24 @@
-This is work in progress tutorial, still missing good software to make it easy to use.
+## This is work in progress tutorial, still missing good software to make it easy to use.
 
-Note: This is Android ONLY  
+**Note: This is Android ONLY, v11 minimal for ethernet tethering**
 
-# Requirement:  Type C to Ethernet Adapter
+**Requirement:  Type C to Ethernet Adapter**
 
-** Item 8 From DIY Soports Camera Shopping List**
+Item 8 From DIY Soports Camera Shopping List
    - [Type C to Ethernet Adapter](https://www.amazon.com/gp/product/B0C3GHBLB6/)
+
+Follow this tutorial:
+[https://reolink.com/blog/stream-ip-camera-to-youtube/](https://reolink.com/blog/stream-ip-camera-to-youtube/)
+
+Tips:
+1. You can get the IP address of camera from Reolink mobile app
+
+1. Use "MBS Studio" Android app instead of OBS Studio
+
+![MBS-Studio](https://github.com/litemoment/litemoment-scripts/assets/1862669/3069d6dd-bc31-45fb-8bf6-51a53674442c)
+
+Issues:
+* You will still have to use YouTube desktop UI to check streaming status and get URL
+* Still haven't tested throughly for streaming quality
+
 
