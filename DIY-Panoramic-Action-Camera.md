@@ -28,6 +28,10 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
 8. **(Optional) Android REOCAM time sync - Type C to Ethernet Adapter**
    - [Amazon Link](https://www.amazon.com/gp/product/B0C3GHBLB6/)
 
+9. **(Optional) REOCAM Powerbank Adapter Straps**
+   - [Amazon Link](https://www.amazon.com/dp/B097BG9Q9F)
+
+
 
 Make sure to check the specifications and compatibility of each item before making a purchase. Enjoy capturing your sports adventures in stunning 4K!
 
