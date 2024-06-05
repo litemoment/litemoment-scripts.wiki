@@ -7,6 +7,8 @@
 Item 8 From DIY Soports Camera Shopping List
    - [Type C to Ethernet Adapter](https://www.amazon.com/gp/product/B0C3GHBLB6/)
 
+## RTSP Live Stream
+
 Follow this tutorial:
 [https://reolink.com/blog/stream-ip-camera-to-youtube/](https://reolink.com/blog/stream-ip-camera-to-youtube/)
 
@@ -25,5 +27,11 @@ Tips:
 Issues:
 * You will still have to use YouTube desktop UI to check streaming status and get URL
 * Still haven't tested throughly for streaming quality
+
+## Android Screen Live Stream
+
+Use Reolink android app to show live on phone screen
+
+[Cast Screen to YouTube Live](https://support.google.com/youtube/answer/9228390?hl=en&co=GENIE.Platform%3DAndroid)
 
 
