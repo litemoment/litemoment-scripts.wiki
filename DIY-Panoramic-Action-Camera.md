@@ -18,6 +18,7 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
 
 5. **Tripod**
    - [Amazon Link](https://www.amazon.com/gp/product/B06XGLP733/)
+   - [BHPhoto Link](https://www.bhphotovideo.com/c/product/1273390-REG/impact_ls_13hbi_heavy_duty_light_stand.html)
 
 6. **SD Card**
    - [Amazon Link](https://www.amazon.com/gp/product/B0C1PT9XXS/)
