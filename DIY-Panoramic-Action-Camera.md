@@ -6,8 +6,8 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
    - [Amazon Link](https://www.amazon.com/gp/product/B0B2P9RL53/)
 
 2. **Power Bank 12V**
-   - [Amazon Link Talentcell ~10hr recording time](https://www.amazon.com/gp/product/B00ME3ZH7C/)
-   - [Amazon Link Shanqiu](https://www.amazon.com/gp/product/B089SQFCBW/)
+   - [Amazon Link Talentcell 8+hr recording time](https://www.amazon.com/gp/product/B00ME3ZH7C/)
+   - [Amazon Link Shanqiu 12+hr recording time](https://www.amazon.com/gp/product/B089SQFCBW/)
 
 3. **DC Connector**
    - [Amazon Link Coupler](https://www.amazon.com/gp/product/B081ZGSKYX/)
