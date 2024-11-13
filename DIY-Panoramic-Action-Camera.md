@@ -9,21 +9,21 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
    - [Amazon Link Talentcell ~10hr recording time](https://www.amazon.com/gp/product/B00ME3ZH7C/)
    - [Amazon Link Shanqiu](https://www.amazon.com/gp/product/B089SQFCBW/)
 
-3. **DC 12V Cable 20ft**
-   - [Amazon Link](https://www.amazon.com/gp/product/B09BTMDQNR/)
-
-4. **DC Connector**
+3. **DC Connector**
    - [Amazon Link Coupler](https://www.amazon.com/gp/product/B081ZGSKYX/)
    - [Amazon Link 90 Degree Coupler](https://www.amazon.com/gp/product/B09573KNGW/)
 
-5. **Carry Case**
+4. **Carry Case**
    - [Amazon Link](https://www.amazon.com/gp/product/B01M2YS8K6/)
 
-6. **Tripod**
+5. **Tripod**
    - [Amazon Link](https://www.amazon.com/gp/product/B06XGLP733/)
 
-7. **SD Card**
+6. **SD Card**
    - [Amazon Link](https://www.amazon.com/gp/product/B0C1PT9XXS/)
+
+7. **(Optional) DC 12V Cable 20ft**
+   - [Amazon Link](https://www.amazon.com/gp/product/B09BTMDQNR/)
 
 8. **(Optional) Android REOCAM time sync - Type C to Ethernet Adapter**
    - [Amazon Link](https://www.amazon.com/gp/product/B0C3GHBLB6/)
