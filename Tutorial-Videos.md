@@ -11,7 +11,8 @@
 
 ## Reolink Panoramic Camera: REOCAM
    - [Set Camera Time](https://youtu.be/QGvY1PaJ9WU)
-   - [Reolink requires FAT Format SD Card](https://youtu.be/kmhtmoG31_s)
+   - [Reolink requires FAT32 Format SD Card - Mac](https://youtu.be/kmhtmoG31_s)
+   - [Link: FAT32 Format SD Card - Win](https://support.reolink.com/hc/en-us/articles/22566454818585-How-to-Format-a-microSD-card-on-PC/)
    - [Rename SD Card and New Project for REOCAM](https://youtu.be/mJUMgQ-0Ie8)
    - [Record Audio Time](https://youtu.be/DPde85elbIo)
    - [Sync Audio Time](https://youtu.be/w5t0ZEW4Z0I)
