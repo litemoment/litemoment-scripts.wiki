@@ -41,7 +41,7 @@ Make sure to check the specifications and compatibility of each item before maki
 Follow these steps to set up your Reolink camera for optimal action SD recording:
 
 1. **Audio Recording:**
-   - Enable audio recording in the camera settings.
+   - Enable audio recording in the camera settings-Sounds.
 
 2. **Camera Recording Schedule:**
    - Set up a recording schedule for your camera.
