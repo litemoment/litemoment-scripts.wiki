@@ -8,7 +8,7 @@
    - [Reset Cache for disk space](https://youtu.be/3ObshCb1o4s)
 
 ## Lite Button Clicker Sync to App
-   - [Sync Lites - cn](https://youtube.com/shorts/oDWwGKH9AUI)
+   - [Sync Lites - cn](https://youtube.com/shorts/0YPBPkct21U)
 
 ## Reolink Panoramic Camera: REOCAM
    - [Set Camera Time](https://youtu.be/QGvY1PaJ9WU)
@@ -26,13 +26,13 @@
 ![REOCAM-Setup](https://github.com/user-attachments/assets/9a6f50ec-2f7f-46b1-81d6-40194c11e0a9)
 
 ## Litemoment Mobile App
-   - [App REOCAM SD import - cn](https://youtube.com/shorts/pfERf0JbIE4)
-   - [App quick trim - cn](https://youtu.be/LeWKEqtcRq0)
-   - [App add cloud lite if without BLE Clicker - cn](https://youtu.be/F8aZPRB45DE)
+   - [App REOCAM SD import - cn](https://youtube.com/shorts/TiVnaGvmb-w)
+   - [App quick trim - cn](https://youtu.be/fKKMoDMtFbg)
+   - [App add cloud lite without BLE Clicker - cn](https://youtu.be/au0jG7486AM)
    - [Action Camera Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
    - [App Slowmo - Quick Trim en](https://youtube.com/shorts/h-kvpgK2pSo)
    - [App Annotation SPen - cap en](https://youtu.be/ruV0LbEMEOA)
-   - [App Moon Batch Trim - cn](https://youtu.be/oaqFKGtRJYY)
+   - [App Moon Batch Trim - cn](https://youtu.be/hxqC_yHC1y4)
    - [YouTube 4k and pinch zoom to view details](https://www.youtube.com/watch?v=6iGJ1UGkrvk?feature=share)
 <!--
    - [Sun icon - Quick Trim Highlights](https://youtu.be/CpqWwkGFoWk)
