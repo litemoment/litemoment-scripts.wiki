@@ -25,10 +25,11 @@
 ## Litemoment Mobile App
    - [App REOCAM SD import - cn](https://youtube.com/shorts/pfERf0JbIE4)
    - [App quick trim - cn](https://youtu.be/LeWKEqtcRq0)
+   - [App add cloud lite if without BLE Clicker - cn](https://youtu.be/F8aZPRB45DE)
    - [Action Camera Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
    - [App Slowmo - Quick Trim en](https://youtube.com/shorts/h-kvpgK2pSo)
    - [App Annotation SPen - cap en](https://youtu.be/ruV0LbEMEOA)
-   - [App Moon batch trim and add lite - cn](https://youtube.com/shorts/5-rA7BYJcBE)
+   - [App Moon Batch Trim - cn](https://youtu.be/oaqFKGtRJYY)
    - [YouTube 4k and pinch zoom to view details](https://www.youtube.com/watch?v=6iGJ1UGkrvk?feature=share)
    - [Sun icon - Quick Trim Highlights](https://youtu.be/CpqWwkGFoWk)
    - [Scan QR Sync to Desktop](https://youtube.com/shorts/Cd48jQBnl2g?feature=share)
