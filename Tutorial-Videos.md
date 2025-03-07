@@ -21,6 +21,14 @@
 
 https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-4191-ac74-545b3d356705
 
+## Litemoment Mobile App
+   - [Action Camera Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
+   - [Sun icon - Quick Trim Highlights](https://youtu.be/CpqWwkGFoWk)
+   - [Moon icon - Quick Highlights Compilation](https://youtu.be/MEMM-XNF0eY)
+   - [Scan QR Sync to Desktop](https://youtube.com/shorts/Cd48jQBnl2g?feature=share)
+   - [App Play Audio Time and Show Screen Clock](https://youtube.com/shorts/Qrf3gmAp0Yw?feature=share)
+   - [YouTube 4k and pinch zoom to view details](https://www.youtube.com/watch?v=6iGJ1UGkrvk?feature=share)
+
 ## GoPro Camera
    - [Rename SD Card for GoPro](https://youtu.be/rlrpLLpWtig)
    - [New Project for GoPro](https://youtu.be/i-Y9jCe1xas)
@@ -56,10 +64,3 @@ https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-41
 /usr/sbin/softwareupdate --install-rosetta --agree-to-license
 ```
 
-## Litemoment Mobile App
-   - [Action Camera Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
-   - [Sun icon - Quick Trim Highlights](https://youtu.be/CpqWwkGFoWk)
-   - [Moon icon - Quick Highlights Compilation](https://youtu.be/MEMM-XNF0eY)
-   - [Scan QR Sync to Desktop](https://youtube.com/shorts/Cd48jQBnl2g?feature=share)
-   - [App Play Audio Time and Show Screen Clock](https://youtube.com/shorts/Qrf3gmAp0Yw?feature=share)
-   - [YouTube 4k and pinch zoom to view details](https://www.youtube.com/watch?v=6iGJ1UGkrvk?feature=share)
