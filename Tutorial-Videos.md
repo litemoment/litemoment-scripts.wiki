@@ -20,6 +20,8 @@
    - [Sync Audio Time](https://youtu.be/w5t0ZEW4Z0I)
 
 https://github.com/litemoment/litemoment-scripts/assets/1862669/c5015bde-e6c0-4191-ac74-545b3d356705
+![REOCAM-Assembled-en](https://github.com/user-attachments/assets/d1698356-bd51-4497-8a93-64d246ed7c3a)
+![REOCAM-Setup](https://github.com/user-attachments/assets/9a6f50ec-2f7f-46b1-81d6-40194c11e0a9)
 
 ## Litemoment Mobile App
    - [Action Camera Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
