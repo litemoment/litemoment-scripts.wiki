@@ -16,8 +16,11 @@
    - [Link: FAT32 Format SD Card 32G - Win](https://support.reolink.com/hc/en-us/articles/22566454818585-How-to-Format-a-microSD-card-on-PC/)
    - [Link: FAT32 Format SD Card >64G diskgenius - Win](https://www.diskgenius.com/resource/how-to-format-sd-card-to-fat32.html)
    - [Rename SD Card and New Project for REOCAM](https://youtu.be/mJUMgQ-0Ie8)
+   - [Add Reolink SD Card](https://youtu.be/jhTeQq_4ajs)
+<!--
    - [Record Audio Time](https://youtu.be/DPde85elbIo)
    - [Sync Audio Time](https://youtu.be/w5t0ZEW4Z0I)
+-->
 
 ![REOCAM-Assembled-en](https://github.com/user-attachments/assets/d1698356-bd51-4497-8a93-64d246ed7c3a)
 ![REOCAM-Setup](https://github.com/user-attachments/assets/9a6f50ec-2f7f-46b1-81d6-40194c11e0a9)
@@ -31,21 +34,11 @@
    - [App Annotation SPen - cap en](https://youtu.be/ruV0LbEMEOA)
    - [App Moon Batch Trim - cn](https://youtu.be/oaqFKGtRJYY)
    - [YouTube 4k and pinch zoom to view details](https://www.youtube.com/watch?v=6iGJ1UGkrvk?feature=share)
+<!--
    - [Sun icon - Quick Trim Highlights](https://youtu.be/CpqWwkGFoWk)
    - [Scan QR Sync to Desktop](https://youtube.com/shorts/Cd48jQBnl2g?feature=share)
    - [App Play Audio Time and Show Screen Clock](https://youtube.com/shorts/Qrf3gmAp0Yw?feature=share)
-
-## GoPro Camera
-   - [Rename SD Card for GoPro](https://youtu.be/rlrpLLpWtig)
-   - [New Project for GoPro](https://youtu.be/i-Y9jCe1xas)
-
-## dji Camera
-   - [Record Time Soundwave on dji action 2](https://youtu.be/0QGA3F0Hfek)
-
-## veo 2 camera 
-   - [Record Time Soundwave on veo 2](https://youtu.be/OohojuvtQ5M)
-   - [New Project veo video from local file](https://youtu.be/SxBehueUa30)
-   - [Sync veo video to accurate time by audio](https://youtu.be/3klwT2I6gLc)
+-->
 
 ## Use SD Card with Litemoment Desktop Software
    - [Change SD Card for GoPro](https://youtu.be/ytDlG6aYnz4)
@@ -70,3 +63,14 @@
 /usr/sbin/softwareupdate --install-rosetta --agree-to-license
 ```
 
+## GoPro Camera
+   - [Rename SD Card for GoPro](https://youtu.be/rlrpLLpWtig)
+   - [New Project for GoPro](https://youtu.be/i-Y9jCe1xas)
+
+## dji Camera
+   - [Record Time Soundwave on dji action 2](https://youtu.be/0QGA3F0Hfek)
+
+## veo 2 camera 
+   - [Record Time Soundwave on veo 2](https://youtu.be/OohojuvtQ5M)
+   - [New Project veo video from local file](https://youtu.be/SxBehueUa30)
+   - [Sync veo video to accurate time by audio](https://youtu.be/3klwT2I6gLc)
