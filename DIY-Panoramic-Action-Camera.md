@@ -20,8 +20,9 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
    - [Amazon Link](https://www.amazon.com/gp/product/B06XGLP733/)
    - [BHPhoto Link](https://www.bhphotovideo.com/c/product/1273390-REG/impact_ls_13hbi_heavy_duty_light_stand.html)
 
-6. **SD Card**
+6. **SD Card and Reader**
    - [Amazon Link](https://www.amazon.com/gp/product/B0C1PT9XXS/)
+   - [Amazon Link](https://www.amazon.com/Anker-Reader-PowerExpand-Memory-Connectors/dp/B08VDWFSSX/)
 
 7. **(Optional) DC 12V Cable 20ft**
    - [Amazon Link](https://www.amazon.com/gp/product/B09BTMDQNR/)
