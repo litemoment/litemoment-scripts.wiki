@@ -42,7 +42,7 @@
      - **1 click** → Highlight  
      - **2 clicks** → VAR  
      - **3 clicks** → Goal  
-   - Refer to this [tutorial](https://www.youtube.com/watch?v=shwZkDVd3Sw) for usage.  
+   - Refer to this [tutorial](https://www.youtube.com/watch?v=shwZkDVd3Sw) for usage. This is not REOCAM, but usage is same. 
 
 3. **Sync BLE Clicker Data Before Importing the SD Card**  
    - Learn how to sync BLE Clicker data: [BLE Clicker Sync Tutorial](https://www.youtube.com/shorts/0YPBPkct21U).  
