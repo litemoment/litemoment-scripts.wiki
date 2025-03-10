@@ -1,0 +1,38 @@
+# REOCAM-WiFi (2025 Version of REOCAM)  
+
+## Overview  
+
+**REOCAM-WiFi** is a customized **Reolink Duo 2 WiFi** camera designed to function as a **sports AI camera** for automated video recording and highlight extraction.  
+
+## Usage  
+
+### 1. Preparation  
+
+Before using REOCAM-WiFi, follow these steps to set up your mobile hotspot and connect the camera:  
+
+1. **Configure Your Mobile Hotspot**  
+   - Set the **WiFi SSID** (network name) to:  
+     ```
+     reocam-wifi
+     ```
+   - Set the **WiFi password** to:  
+     ```
+     litemoment.com (please please change this default password to another secure one after this tutorial)
+     ```  
+
+2. **Connect REOCAM-WiFi to the Mobile Hotspot**  
+   - Use the **Reolink Official App** to configure your camera and connect it to your mobile hotspot.  
+
+### 2. Sync Time Automatically  
+
+To ensure accurate timestamps in recorded videos, REOCAM-WiFi syncs its time automatically:  
+
+1. **Turn On Your Mobile Hotspot**  
+   - Once the camera connects to the hotspot, it will automatically synchronize the time within **one minute**.  
+
+2. **Verify Time Sync** *(Optional)*  
+   - Open the **Reolink Official App** to check and adjust the camera settings if needed.  
+
+---
+
+By following these steps, your **REOCAM-WiFi** will be properly set up for seamless video recording and time synchronization. 🚀  
