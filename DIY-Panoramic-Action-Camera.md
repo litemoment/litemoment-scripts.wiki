@@ -60,20 +60,24 @@ Follow these steps to set up your Reolink camera for optimal action SD recording
 
 6. **Image Settings(improvement for dim light recording):**
    - increase 10-20% brightness
-   - increase 10-20% contrast
+   - increase 5-10% contrast
 
-7. **Mac Disk Utility Format:**
+7. **Network-Server Settings:**
+   - Enable: RTMP,RTSP,HTTP,HTTPS
+
+8. **Mac Disk Utility Format:**
    - Format the SD card using Mac Disk Utility with the "FAT" file system.
 
-8. **Prepare SD Card:**
+9. **Prepare SD Card:**
    - Ensure your SD card is properly inserted.
 
-9. **Boot Time:**
+10. **Boot Time:**
    - Reolink boot time is about 15 seconds.
+   - Try 5 mins after game recording before shutdown power.
 
-10. **Name Your SD Card:**
+11. **Name Your SD Card:**
    - Assign a name to your SD card.
-   - Create a camera with the type "reolink"
+   - Create a camera with the type "reolink_duo2"
    - More details in video tutorial
 
 Ensure you review the provided pictures for accurate configuration. Following these steps will optimize your Reolink camera for action SD recording.
