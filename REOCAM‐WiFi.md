@@ -32,6 +32,7 @@ To ensure accurate timestamps in recorded videos, REOCAM-WiFi syncs its time aut
 
 2. **Verify Time Sync** *(Optional)*  
    - Open the **Reolink Official App** to check and adjust the camera settings if needed.  
+   - Or preview field setup if needed.  
 
 ---
 
