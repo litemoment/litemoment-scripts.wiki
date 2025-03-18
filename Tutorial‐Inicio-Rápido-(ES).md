@@ -76,3 +76,34 @@
   - Gratis para **menos de 200 LITEs/mes**  
   - **$9.99/mes** para LITEs ilimitados  
 - **BLE Clicker** *(Disponible en la [Tienda Litemoment](http://webapp.litemoment.com) después de iniciar sesión)*  
+
+# More Videos  :es: 
+
+## AI
+   - [AI short highlight video for REOCAM](https://youtu.be/AoOV3mJ_Nao)
+   - [Ken Burns Effect by hand](https://youtu.be/thaaUh_2qlM)
+   - [Reset Cache for disk space](https://youtu.be/dRwU9q96vqc)
+
+## Lite Button Clicker Sync to App
+   - [Sync Lites](https://youtube.com/shorts/w7rNfn2ctm8)
+   - [Mark highlights during match](https://youtu.be/-MhAMCHAa4A)
+   - [Login Account And Sync Cloud Lites](https://youtu.be/vi7c7k7_xCs)
+
+## Reolink Panoramic Camera: REOCAM
+   - [Set Camera Time](https://youtu.be/QGvY1PaJ9WU)
+   - [Reolink requires FAT32 Format SD Card - Mac](https://youtu.be/kmhtmoG31_s)
+   - [Add REOCAM SD Card and New Project](https://youtu.be/zf38OuQJCSM)
+   - [REOCAM output resolution](https://youtu.be/M6wMzpxhH78)
+
+## Litemoment Mobile App
+   - [App REOCAM SD import](https://youtube.com/shorts/swVNT8CNzVw)
+   - [App quick trim](https://youtu.be/PW6tjmkgbrs)
+   - [App add cloud lite without BLE Clicker](https://youtu.be/BDI8c4pcJDw)
+   - [App Slowmo - Quick Trim](https://youtube.com/shorts/nJCmxoPE2yo)
+   - [App Annotation Samsung SPen](https://youtu.be/0xrALgVydoQ)
+   - [App Moon Batch Trim](https://youtu.be/1fzZicFlYzo)
+
+## Litemoment Desktop Software
+   - [Switch Edit Modes](https://youtu.be/PUI1Ay-57D0)
+   - [Highlight and Tags Edit](https://youtu.be/uMtuQ7L6-I8)
+   - [Edit Local Video](https://youtu.be/LVc_jkiCwAY)
