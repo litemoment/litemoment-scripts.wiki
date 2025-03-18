@@ -45,8 +45,8 @@
 -->
 
 ## Use SD Card with Litemoment Desktop Software
+   - [Add REOCAM SD Card and New Project](https://youtu.be/zf38OuQJCSM)
    - [Change SD Card for GoPro](https://youtu.be/ytDlG6aYnz4)
-   - [Add Reolink SD Card](https://youtu.be/jhTeQq_4ajs)
 
 ## Litemoment Desktop Software
    - [Switch Edit Modes](https://youtu.be/PUI1Ay-57D0)
