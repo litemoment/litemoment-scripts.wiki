@@ -30,15 +30,15 @@
 ![REOCAM-Setup](https://github.com/user-attachments/assets/9a6f50ec-2f7f-46b1-81d6-40194c11e0a9)
 
 ## Litemoment Mobile App
-   - [App REOCAM SD import - cn](https://youtube.com/shorts/TiVnaGvmb-w)
-   - [App quick trim - cn](https://youtu.be/fKKMoDMtFbg)
-   - [App add cloud lite without BLE Clicker - cn](https://youtu.be/au0jG7486AM)
-   - [Action Camera Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
-   - [App Slowmo - Quick Trim en](https://youtube.com/shorts/h-kvpgK2pSo)
-   - [App Annotation SPen - cap en](https://youtu.be/ruV0LbEMEOA)
-   - [App Moon Batch Trim - cn](https://youtu.be/hxqC_yHC1y4)
+   - [App REOCAM SD import](https://youtube.com/shorts/swVNT8CNzVw)
+   - [App quick trim](https://youtu.be/PW6tjmkgbrs)
+   - [App add cloud lite without BLE Clicker](https://youtu.be/BDI8c4pcJDw)
+   - [App Slowmo - Quick Trim](https://youtube.com/shorts/nJCmxoPE2yo)
+   - [App Annotation Samsung SPen](https://youtu.be/0xrALgVydoQ)
+   - [App Moon Batch Trim](https://youtu.be/1fzZicFlYzo)
    - [YouTube 4k and pinch zoom to view details](https://www.youtube.com/watch?v=6iGJ1UGkrvk?feature=share)
 <!--
+   - [Action Camera Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
    - [Sun icon - Quick Trim Highlights](https://youtu.be/CpqWwkGFoWk)
    - [Scan QR Sync to Desktop](https://youtube.com/shorts/Cd48jQBnl2g?feature=share)
    - [App Play Audio Time and Show Screen Clock](https://youtube.com/shorts/Qrf3gmAp0Yw?feature=share)
