@@ -15,13 +15,13 @@
    - Sigue la guía [Cámara de Acción Panorámica DIY](https://github.com/litemoment/litemoment-scripts/wiki/DIY-Panoramic-Action-Camera) para configurar la REOCAM.  
 
 2. **Importar la Tarjeta SD en la Aplicación de Android**  
-   - Mira el [tutorial de importación](https://www.youtube.com/shorts/TiVnaGvmb-w).  
+   - Mira el [tutorial de importación](https://youtube.com/shorts/zLLqmlFdPXU).  
 
 3. **Recortar Rápidamente en la Aplicación**  
-   - Aprende a recortar videos rápidamente en el [tutorial de recorte rápido](https://www.youtube.com/watch?v=fKKMoDMtFbg).  
+   - Aprende a recortar videos rápidamente en el [tutorial de recorte rápido](https://youtu.be/E0bvKgRXO2w).  
 
 4. **Recorte en Cámara Lenta en la Aplicación**  
-   - Usa el recorte en cámara lenta para mayor precisión ([tutorial](https://www.youtube.com/shorts/h-kvpgK2pSo)).  
+   - Usa el recorte en cámara lenta para mayor precisión ([tutorial](https://youtube.com/shorts/pVU-2iGCMs8)).  
 
 ## **Requisitos**  
 
@@ -42,19 +42,19 @@
      - **1 clic** → Destacado  
      - **2 clics** → VAR  
      - **3 clics** → Gol  
-   - Consulta este [tutorial](https://www.youtube.com/watch?v=shwZkDVd3Sw) sobre su uso. No es REOCAM, pero el uso es el mismo.  
+   - Consulta este [tutorial](https://youtu.be/-MhAMCHAa4A) sobre su uso. No es REOCAM, pero el uso es el mismo.  
 
 3. **Sincronizar los Datos del BLE Clicker Antes de Importar la Tarjeta SD**  
-   - Aprende a sincronizar el BLE Clicker: [Tutorial de Sincronización del BLE Clicker](https://www.youtube.com/shorts/0YPBPkct21U).  
+   - Aprende a sincronizar el BLE Clicker: [Tutorial de Sincronización del BLE Clicker](https://youtube.com/shorts/w7rNfn2ctm8).  
 
 4. **Importar la Tarjeta SD en la Aplicación de Android**  
-   - Sigue el [tutorial de importación](https://www.youtube.com/shorts/TiVnaGvmb-w).  
+   - Sigue el [tutorial de importación](https://youtube.com/shorts/zLLqmlFdPXU).  
 
 5. **Ver los Marcadores LITE en la Línea de Tiempo y Recortar en Lote**  
-   - Observa cómo aparecen los LITEs en la línea de tiempo: [Tutorial de Recorte en Lote](https://www.youtube.com/watch?v=hxqC_yHC1y4).  
+   - Observa cómo aparecen los LITEs en la línea de tiempo: [Tutorial de Recorte en Lote](https://youtu.be/0q37zZqms1o).  
 
 6. **Usar el Servicio en la Nube sin un BLE Clicker (Opcional)**  
-   - Incluso sin un BLE Clicker, los servicios en la nube pueden ayudar con la extracción de momentos destacados: [Tutorial del Servicio en la Nube](https://www.youtube.com/watch?v=au0jG7486AM).  
+   - Incluso sin un BLE Clicker, los servicios en la nube pueden ayudar con la extracción de momentos destacados: [Tutorial del Servicio en la Nube](https://youtu.be/vxKwic5qyQ0).  
 
 ## **Consejos**  
 
