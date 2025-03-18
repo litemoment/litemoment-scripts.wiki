@@ -49,6 +49,10 @@
    - [Add Reolink SD Card](https://youtu.be/jhTeQq_4ajs)
 
 ## Litemoment Desktop Software
+   - [Switch Edit Modes](https://youtu.be/PUI1Ay-57D0)
+   - [Highlight and Tags Edit](https://youtu.be/uMtuQ7L6-I8)
+   - [Edit Local Video](https://youtu.be/LVc_jkiCwAY)
+<!--
    - [Software Installation](https://youtu.be/q_z19-yzgpg)
    - [Login Account And Sync Cloud Lites](https://youtu.be/G8eNWVP6DCI)
    - [Switch Edit Modes](https://youtu.be/k26cHw9ru_I)
@@ -59,6 +63,7 @@
    - [Open Local Video](https://youtu.be/k1GoDr8RMVI)
    - [Sync Time by Screen Clock](https://youtu.be/hoa-aiBhIgU)
    - [Ken Burns Effect by hand](https://youtu.be/IEv6Ekojj8g)
+-->
 
 ## Litemoment Desktop for m1/m2 requires rosetta
 <img width="837" alt="Screenshot 2024-01-29 at 1 19 43 PM" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/f3246f00-823f-4055-86c4-bdecd5e1d6bc">
