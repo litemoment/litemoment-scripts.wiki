@@ -92,7 +92,7 @@
 ## Reolink Panoramic Camera: REOCAM
    - [Set Camera Time](https://youtu.be/QGvY1PaJ9WU)
    - [Reolink requires FAT32 Format SD Card - Mac](https://youtu.be/kmhtmoG31_s)
-   - [Add REOCAM SD Card and New Project](https://youtu.be/zf38OuQJCSM)
+   - [Add REOCAM SD Card and New Project](https://youtu.be/2NXteK8YGSI)
    - [REOCAM output resolution](https://youtu.be/M6wMzpxhH78)
 
 ## Litemoment Mobile App
@@ -104,6 +104,6 @@
    - [App Moon Batch Trim](https://youtu.be/1fzZicFlYzo)
 
 ## Litemoment Desktop Software
-   - [Switch Edit Modes](https://youtu.be/PUI1Ay-57D0)
-   - [Highlight and Tags Edit](https://youtu.be/uMtuQ7L6-I8)
-   - [Edit Local Video](https://youtu.be/LVc_jkiCwAY)
+   - [Switch Edit Modes](https://youtu.be/6h5TGBR8krA)
+   - [Highlight and Tags Edit](https://youtu.be/I1oF982ICTI)
+   - [Edit Local Video](https://youtu.be/pep3riH1-u4)
