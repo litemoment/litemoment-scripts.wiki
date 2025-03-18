@@ -2,13 +2,14 @@
 # Howto Videos  :us: 
 
 ## AI
+   - [AI short highlight video for REOCAM](https://youtu.be/vBqRDg7l8Tw)
    - [AI full game video for REOCAM](https://youtu.be/gRmlKLnuJu8)
-   - [AI short highlight video for REOCAM](https://youtu.be/2vSsi-AMGPc)
-   - [Ken Burns Effect by hand](https://youtu.be/IEv6Ekojj8g)
-   - [Reset Cache for disk space](https://youtu.be/3ObshCb1o4s)
+   - [Ken Burns Effect by hand](https://youtu.be/fZKtkWqNIkA)
+   - [Reset Cache for disk space](https://youtu.be/X-2OfdwJZNU)
 
 ## Lite Button Clicker Sync to App
-   - [Sync Lites - cn](https://youtube.com/shorts/0YPBPkct21U)
+   - [Sync Lites](https://youtube.com/shorts/BjImLOEeMz4)
+   - [Mark highlights during match](https://youtu.be/N49k3tjBQno)
 
 ## Reolink Panoramic Camera: REOCAM
    - [Set Camera Time](https://youtu.be/QGvY1PaJ9WU)
