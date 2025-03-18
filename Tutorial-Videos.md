@@ -10,6 +10,7 @@
 ## Lite Button Clicker Sync to App
    - [Sync Lites](https://youtube.com/shorts/BjImLOEeMz4)
    - [Mark highlights during match](https://youtu.be/N49k3tjBQno)
+   - [Login Account And Sync Cloud Lites](https://youtu.be/gF1yD-3Hxtw)
 
 ## Reolink Panoramic Camera: REOCAM
    - [Set Camera Time](https://youtu.be/QGvY1PaJ9WU)
