@@ -21,8 +21,8 @@ Before using REOCAM-WiFi, follow these steps to set up your mobile hotspot and c
      ```  
 
 2. **Connect REOCAM-WiFi to the Mobile Hotspot**  
-   - Use the **Reolink Official App** to configure your camera and connect it to your mobile hotspot.
-   - Use Reolink App for recordind preview
+   - Use the **[Reolink Official App](https://reolink.com/us/software-and-manual/)** to configure your camera and connect it to your mobile hotspot.
+   - Use **[Reolink Official App](https://reolink.com/us/software-and-manual/)** for recordind preview
 
 ### 2. Sync Time Automatically  
 
