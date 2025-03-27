@@ -16,7 +16,7 @@ Before using REOCAM-POE, follow steps to connect the camera by cable and enable 
 
 To ensure accurate timestamps in recorded videos, REOCAM-POE syncs its time automatically:  
 
-1. **Turn On Your Mobile Hotspot**  
+1. **Turn On Your Android USB Tethering**  
    - Once the camera connects to the USB Tethering, it will automatically synchronize the time within **one minute**.  
 
 2. **Verify Time Sync** *(Optional)*  
