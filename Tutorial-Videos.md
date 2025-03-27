@@ -13,7 +13,7 @@
    - [Login Account And Sync Cloud Lites](https://youtu.be/gF1yD-3Hxtw)
 
 ## Reolink Panoramic Camera: REOCAM
-   - [Set Camera Time](https://youtu.be/QGvY1PaJ9WU)
+   - [Set Camera Time by Ethernet cable](https://youtu.be/QGvY1PaJ9WU)
    - [Reolink requires FAT32 Format SD Card - Mac](https://youtu.be/kmhtmoG31_s)
    - [Add REOCAM SD Card and New Project](https://youtu.be/zf38OuQJCSM)
    - [REOCAM output resolution](https://youtu.be/QlAtRkAUlsg)
