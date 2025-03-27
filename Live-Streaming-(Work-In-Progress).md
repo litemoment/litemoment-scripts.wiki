@@ -1,12 +1,34 @@
-# Live Streaming to RTMP server: Youtube, FB, Twitch
+# Live Streaming to RTMP Server: YouTube, Facebook, Twitch  
 
-## Shopping List for Your Own Panoramic Action Camera
+## Connect Your Mobile to the Camera via WiFi or USB Tethering  
 
-Text
+Depending on your camera model, follow the respective instructions to establish a connection:  
+- [[REOCAM‐WiFi 2025]]  
+- [[REOCAM‐POE 2024 or Earlier]]  
 
-## App
+## YouTube Channel Setup  
 
-Text
+Before starting the live stream, ensure you have your **Stream Key** ready. Follow these steps:  
+
+1. **Go to [YouTube Studio](https://studio.youtube.com/)**  
+2. **Click "+Create" and select "Go Live"**  
+3. **Copy your Stream URL and Stream Key**  
+
+## App Setup  
+
+1. **Find REOCAM Host**  
+   - Enter your REOCAM account details and click **Find REOCAM Host**.  
+   - The host should be detected and filled in automatically.  
+
+2. **Enter YouTube Stream Details**  
+   - Paste the **Stream URL** and **Stream Key**.  
+   - Click **Start** to begin streaming!  
+
+## Important Streaming Tips  
+
+- Use a **power bank** to prevent battery drain.  
+- Avoid **overheating** by keeping the device well-ventilated.  
+- **DO NOT** lock the mobile screen while streaming.  
 
 <!--
 
