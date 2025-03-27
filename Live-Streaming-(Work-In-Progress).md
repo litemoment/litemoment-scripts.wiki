@@ -12,7 +12,11 @@ Before starting the live stream, ensure you have your **Stream Key** ready. Foll
 
 1. **Go to [YouTube Studio](https://studio.youtube.com/)**  
 2. **Click "+Create" and select "Go Live"**  
+![Youtube-2-Studio](https://github.com/user-attachments/assets/7a8b0f6c-2e12-40dc-b15d-9551d5d99417)
+
 3. **Copy your Stream URL and Stream Key**  
+![Youtube-4-StreamKey](https://github.com/user-attachments/assets/8630cc9d-9f10-4c4b-843c-58797a318583)
+
 
 ## App Setup  
 
@@ -23,6 +27,8 @@ Before starting the live stream, ensure you have your **Stream Key** ready. Foll
 2. **Enter YouTube Stream Details**  
    - Paste the **Stream URL** and **Stream Key**.  
    - Click **Start** to begin streaming!  
+
+![App-live-stream-youtube](https://github.com/user-attachments/assets/3c475271-1b99-4a5e-8ab8-d5f4a049c467)
 
 ## Important Streaming Tips  
 
