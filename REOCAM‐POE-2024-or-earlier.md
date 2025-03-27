@@ -1,4 +1,4 @@
-# REOCAM-POE (2024 or earlier version of REOCAM without WiFi)  
+# REOCAM-POE (2024 or earlier version without WiFi)  
 
 ## Overview  
 
