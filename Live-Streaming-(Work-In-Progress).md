@@ -34,7 +34,7 @@ Before starting the live stream, ensure you have your **Stream Key** ready. Foll
 
 - Use a **power bank** to prevent battery drain.  
 - Avoid **overheating** by keeping the device well-ventilated.  
-- **DO NOT** lock the mobile screen while streaming.  
+- **DO NOT** lock the mobile screen while streaming.  (Enable Developer Mode, then turn on Stay Awake while charging)
 
 <!--
 
