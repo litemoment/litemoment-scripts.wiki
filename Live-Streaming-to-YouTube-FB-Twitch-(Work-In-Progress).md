@@ -1,3 +1,15 @@
+# Live Streaming to RTMP server: Youtube, FB, Twitch
+
+## Shopping List for Your Own Panoramic Action Camera
+
+Text
+
+## App
+
+Text
+
+<!--
+
 ## This is work in progress tutorial, still missing good software to make it easy to use.
 
 **Note: This is Android ONLY, v11 minimal for ethernet tethering**
@@ -34,4 +46,5 @@ Use Reolink android app to show live on phone screen
 
 [Cast Screen to YouTube Live](https://support.google.com/youtube/answer/9228390?hl=en&co=GENIE.Platform%3DAndroid)
 
+-->
 
