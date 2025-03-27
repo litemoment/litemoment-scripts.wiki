@@ -17,8 +17,9 @@ Before using REOCAM-WiFi, follow these steps to set up your mobile hotspot and c
      ```
    - Set the **WiFi password** to:  
      ```
-     litemoment.com (please please change this default password to another secure one after this tutorial)
+     litemoment.com
      ```  
+     (please please change this default password to another secure one after this tutorial)
 
 2. **Connect REOCAM-WiFi to the Mobile Hotspot**  
    - Use the **[Reolink Official App](https://reolink.com/us/software-and-manual/)** to configure your camera and connect it to your mobile hotspot.
