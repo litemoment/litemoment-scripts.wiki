@@ -35,7 +35,8 @@ Before starting the live stream, ensure you have your **Stream Key** ready. Foll
 - Use a **power bank** to prevent battery drain. (The OTG Ethernet Adapter from shopping list has charging port)
 - Avoid **overheating** by keeping the device well-ventilated.  
 - **DO NOT** lock the mobile screen while streaming.  (Enable Developer Mode, then turn on Stay Awake while charging)
-- **MAKE SURE** you have unlimited LTE data plan to avoid sky high billing from carrier
+- **MAKE SURE** you have unlimited LTE data plan to avoid sky high billing from carrier.
+- Live stream quality can reach 1920, but it's limited by your uplink speed.
 
 <!--
 
