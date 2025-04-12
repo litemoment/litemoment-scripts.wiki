@@ -36,6 +36,7 @@
    - [App Slowmo - Quick Trim](https://youtube.com/shorts/nJCmxoPE2yo)
    - [App Annotation Samsung SPen](https://youtu.be/0xrALgVydoQ)
    - [App Moon Batch Trim](https://youtu.be/1fzZicFlYzo)
+   - [App SD Card recordings segmentation](https://youtube.com/shorts/rwslibIxMTc?feature=share)
    - [YouTube 4k and pinch zoom to view details](https://www.youtube.com/watch?v=6iGJ1UGkrvk?feature=share)
 <!--
    - [Action Camera Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
@@ -52,6 +53,8 @@
    - [Switch Edit Modes](https://youtu.be/PUI1Ay-57D0)
    - [Highlight and Tags Edit](https://youtu.be/uMtuQ7L6-I8)
    - [Edit Local Video](https://youtu.be/LVc_jkiCwAY)
+   - [Desktop SD Card recordings segmentation](https://youtu.be/7Dre9neIWuU)
+   - [Matrix Speed Change Effect](https://youtu.be/ggtsPn7TbTs)
 <!--
    - [Software Installation](https://youtu.be/q_z19-yzgpg)
    - [Login Account And Sync Cloud Lites](https://youtu.be/G8eNWVP6DCI)
