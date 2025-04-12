@@ -102,8 +102,11 @@
    - [Cámara lenta y recorte rápido en la aplicación](https://youtube.com/shorts/pVU-2iGCMs8)  
    - [Recorte por lotes en modo Luna](https://youtu.be/0q37zZqms1o)  
    - [Anotación con Samsung SPen en la aplicación](https://youtu.be/IAvhUbuO1Mw)  
+   - [Segmentación de grabaciones en tarjeta SD desde la app](https://youtube.com/shorts/Op9hOiaE8Rg?feature=share)
 
 ## Software de Escritorio de Litemoment  
    - [Cambiar modos de edición](https://youtu.be/6h5TGBR8krA)  
    - [Editar momentos destacados y etiquetas](https://youtu.be/I1oF982ICTI)  
    - [Editar video local](https://youtu.be/pep3riH1-u4)
+   - [Segmentación de grabaciones en tarjeta SD desde el escritorio](https://youtu.be/UfZH0yayDnU)
+   - [Efecto de cambio de velocidad estilo Matrix](https://youtu.be/RR1ZRR32orc)
