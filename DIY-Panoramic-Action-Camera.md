@@ -7,6 +7,7 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
    - [Amazon Link for making 2025 Version REOCAM-WiFi](https://www.amazon.com/REOLINK-Ultra-Wide-Detection-Waterproof-Duo/dp/B0B2P9GH3C/)
 
 2. **Power Bank 12V**
+   - [Amazon Link LiFePO4 12+hr recording time](https://www.amazon.com/dp/B0C657TPCN)
    - [Amazon Link Talentcell 8+hr recording time](https://www.amazon.com/gp/product/B00ME3ZH7C/)
    - [Amazon Link Shanqiu 12+hr recording time](https://www.amazon.com/gp/product/B089SQFCBW/)
 
