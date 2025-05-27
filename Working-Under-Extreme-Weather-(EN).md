@@ -1,7 +1,7 @@
 # Working Under Extreme Weather
 * **Use weight on tripod legs (Sports wagon, water bags etc)**
 * **DIY water proof cover**
-* **Bring Spare Quick Release**
+* **Bring Spare Quick Release (Free Download 3D Models)**
 
 ***
 # It happens! Click to watch
