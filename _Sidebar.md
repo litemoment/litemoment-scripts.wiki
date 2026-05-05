@@ -1,4 +1,4 @@
 - [[Home]]
-- [[01_DIY Panoramic Action Camera]]
-- [[02_Tutorial Videos]]
-- [[03_3D Print REOCAM Tripod Quick Release]]
+- [[DIY Panoramic Action Camera]]
+- [[Tutorial Videos]]
+- [[3D Print REOCAM Tripod Quick Release]]
