@@ -4,10 +4,10 @@
 
 1. Set up a tripod and camera on the field, turn on the power to start recording, then turn off after the match.  
 2. Use an Android phone or a Mac M‑series computer to read the camera’s SD card and generate the full match video. ([Tutorial 1](#tutorial-1-import-full-match-video-from-sd-card))  
-   - **Optional**: Mac M‑series computers can generate a free AI‑auto‑tracking version of the video. ([Tutorial 2](#tutorial-2-start-ai-task-on-mac-m-series))  
+   - **Optional**: Mac M‑series computers can generate a free AI‑auto‑tracking version of the video. ([Tutorial 2](#tutorial-2-start-ai-task-on-mac-mseries))
    - **Optional**: Record highlight moments (Clicker) during the match to create short clips afterwards. ([Tutorial 3](#tutorial-3-match-highlight-marking-and-short-video-clipping))  
-   - **Optional**: Record highlight moments (Agent) during the match to send short videos in real time to a Telegram channel. ([Tutorial 4.1](#tutorial-4-real-time-short-videos-to-telegram-and-on-site-ai-short-videos), [4.2](#tutorial-4-real-time-short-videos-to-telegram-and-on-site-ai-short-videos))  
-   - **Optional**: On‑site real‑time AI short videos (Edge AI). ([Tutorial 4.3](#tutorial-4-real-time-short-videos-to-telegram-and-on-site-ai-short-videos), [4.4](#tutorial-4-real-time-short-videos-to-telegram-and-on-site-ai-short-videos))  
+   - **Optional**: Record highlight moments (Agent) during the match to send short videos in real time to a Telegram channel. ([Tutorial 4.1](#tutorial-4-realtime-short-videos-to-telegram-and-onsite-ai-short-videos), [4.2](#tutorial-4-realtime-short-videos-to-telegram-and-onsite-ai-short-videos))  
+   - **Optional**: On‑site real‑time AI short videos (Edge AI). ([Tutorial 4.3](#tutorial-4-realtime-short-videos-to-telegram-and-onsite-ai-short-videos), [4.4](#tutorial-4-realtime-short-videos-to-telegram-and-onsite-ai-short-videos))  
 
 <img width="500" alt="REOCAM-Assembled-en" src="https://github.com/user-attachments/assets/d1698356-bd51-4497-8a93-64d246ed7c3a" />
 <img width="500" alt="REOCAM-Setup" src="https://github.com/user-attachments/assets/9a6f50ec-2f7f-46b1-81d6-40194c11e0a9" />
