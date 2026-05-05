@@ -16,6 +16,12 @@
 4.4 赛场实时发送实时AI版高光短视频到电报频道
 
 
+# Check list for video recording
+* **Use >13feet (4 meters) tripod**
+* **Avoid back light**
+* **Avoid dim light (Litemoment can enhance brightness automatically)**
+
+
 ## AI
    - [AI short highlight video for REOCAM](https://youtu.be/vBqRDg7l8Tw)
    - [AI full game video for REOCAM](https://youtu.be/gRmlKLnuJu8)
