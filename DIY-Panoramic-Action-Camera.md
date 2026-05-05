@@ -41,7 +41,7 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
 
 Before using REOCAM-WiFi, set up your mobile hotspot and connect the camera:  
 
-1. **Configure Your Phone Mobile Hotspot**  
+1. **Configure Your Phone Mobile 5G Hotspot**  
    - Set the **WiFi SSID** (network name) to:  
      ```
      reocam-wifi
