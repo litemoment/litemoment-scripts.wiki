@@ -20,7 +20,7 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
 4. **Carry Case**
    - [Amazon Link](https://www.amazon.com/gp/product/B01M2YS8K6/)
 
-5. **Any Tripod taller than 13ft with 1/4-20 thread **
+5. **Any Tripod taller than 13ft**
    - [Amazon NEEWER Link](https://www.amazon.com/Cushioned-Photography-Reversible-Mounting-Interface/dp/B0BTL5XYN6/?th=1)
    - [Amazon 15.ft Link](https://www.amazon.com/Kate-Heavy-Light-Stand-Tripod/dp/B0F8B71P6R/)
    - [BHPhoto Impact Link](https://www.bhphotovideo.com/c/product/1273390-REG/impact_ls_13hbi_heavy_duty_light_stand.html)
