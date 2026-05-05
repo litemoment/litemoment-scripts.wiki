@@ -37,9 +37,25 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
    - [Amazon Link](https://www.amazon.com/gp/product/B0C3GHBLB6/)
 
 
-# Configuring Your Reolink for Action SD Recording Mode
+# Follow these steps to set up your Reolink camera for optimal action SD recording:
 
-Follow these steps to set up your Reolink camera for optimal action SD recording:
+Before using REOCAM-WiFi, follow these steps to set up your mobile hotspot and connect the camera:  
+
+1. **Configure Your Phone Mobile Hotspot**  
+   - Set the **WiFi SSID** (network name) to:  
+     ```
+     reocam-wifi
+     ```
+   - Set the **WiFi password** to:  
+     ```
+     litemoment.com
+     ```  
+     (please please change this default password to another secure one after this tutorial)
+
+2. **Connect REOCAM-WiFi to the Mobile Hotspot**  
+   - Use the **[Reolink Official App](https://reolink.com/us/software-and-manual/)** to configure your camera and connect it to your mobile hotspot.
+
+# Reolink Official App to configuring Your Reolink Recording Mode
 
 1. **Audio Recording:**
    - Enable audio recording in the camera settings-Sounds.
