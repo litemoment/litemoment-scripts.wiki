@@ -1,4 +1,4 @@
-# Welcome to the litemoment howto wiki!
+# Welcome to the Free veo alternative
 
 # Check list for video recording
 * **Use >13feet (4 meters) tripod**
