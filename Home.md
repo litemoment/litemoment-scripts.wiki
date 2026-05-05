@@ -1,4 +1,5 @@
 # Welcome to THE free veo alternative
+**Developed by amateur football enthusiasts, for football enthusiasts**
 
 # Watch litemoment videos
 * **Telegram Channel "Football Village"(realtime short videos): [https://t.me/s/litemoment/](https://t.me/s/litemoment/)**
