@@ -1,10 +1,9 @@
-- [[Home]]
-- [[DIY Panoramic Action Camera]]
-- [[3D Print REOCAM Tripod Quick Release]]
-- [[Extreme Weather (EN)]]
-- [[Extreme Weather (ES)]]
-
+- **[[Home]]**
+- **[[DIY Panoramic Action Camera]]**
+> - [[3D Print REOCAM Tripod Quick Release]]
+- **[[Tutorial Videos]]**
+> - [[快速上手教程]]
+> - [[Extreme Weather (EN)]]
+> - [[Extreme Weather (ES)]]
 ***
-- [[快速上手教程]]
-- [[Tutorial Videos]]
-- [[Ready To Use REOCAM‐WiFi Set]]
+- **[[Ready To Use REOCAM‐WiFi Set]]**
