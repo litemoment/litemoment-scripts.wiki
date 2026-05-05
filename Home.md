@@ -1,4 +1,4 @@
-# Welcome to free veo alternative
+# Welcome to the free veo alternative
 
 # Watch litemoment videos
 * **Telegram Channel "Football Village"(realtime short videos): [https://t.me/s/litemoment/](https://t.me/s/litemoment/)**
