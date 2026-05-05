@@ -1,6 +1,21 @@
 
 # Howto Videos  :us: 
 
+1 SD卡导入完整比赛视频
+
+2 电脑AI任务启动
+
+3 赛事高光标记与短视频截出
+
+4.1 设置电报频道
+
+4.2 如何从安卓手机发送实时高光短视频到电报频道
+
+4.3 赛场实时AI设置
+
+4.4 赛场实时发送实时AI版高光短视频到电报频道
+
+
 ## AI
    - [AI short highlight video for REOCAM](https://youtu.be/vBqRDg7l8Tw)
    - [AI full game video for REOCAM](https://youtu.be/gRmlKLnuJu8)
