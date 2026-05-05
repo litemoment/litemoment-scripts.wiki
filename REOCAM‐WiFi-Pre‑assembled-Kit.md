@@ -1,4 +1,4 @@
-# REOCAM-WiFi Pre-built (Page Under Construction)
+# REOCAM-WiFi Pre‑assembled Kit (Page Under Construction)
 
 
 **Buy Link(login first): [https://webapp.litemoment.com/](https://webapp.litemoment.com/)**
