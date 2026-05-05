@@ -1,5 +1,5 @@
 # Welcome to THE free veo alternative
-**Developed by amateur football enthusiasts, for football enthusiasts**
+**Developed by amateur football enthusiasts, for football enthusiasts. Yes, you saw that right: build the camera yourself and use our free software — it costs $0. We only charge when you decide to use our cloud service or buy the pre-built camera set.**
 
 # Watch litemoment videos
 * **Telegram Channel "Football Village"(realtime short videos): [https://t.me/s/litemoment/](https://t.me/s/litemoment/)**
