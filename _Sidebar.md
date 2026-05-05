@@ -5,3 +5,4 @@
 - [[Extreme Weather (EN)]]
 - [[Extreme Weather (ES)]]
 - [[Live Streaming (Work In Progress)]]
+- [[Ready To Use REOCAM‐WiFi Set]]
