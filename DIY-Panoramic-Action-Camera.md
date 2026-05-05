@@ -3,7 +3,7 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
 # Shopping List for Your Own Panoramic Action Camera
 
 1. **REOLINK 4K DUO 2 POE or WiFi**
-   - [Amazon Link](https://www.amazon.com/gp/product/B0B2P9RL53/)
+   - [Reolink website](https://reolink.com/product/reolink-duo-wifi/)
    - [Amazon Link for making 2025 Version REOCAM-WiFi](https://www.amazon.com/REOLINK-Ultra-Wide-Detection-Waterproof-Duo/dp/B0B2P9GH3C/)
 
 2. **Power Bank 12V**
