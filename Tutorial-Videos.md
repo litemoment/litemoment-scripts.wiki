@@ -46,7 +46,7 @@
    - Watch the [Android Real‑Time Highlight Short Video Tutorial](https://youtu.be/S8f4X4XPAZU).  
 
 4.3. **On‑site real‑time AI setup requires the following equipment at the match venue**  
-<img width="500" height="282" alt="NX-4 3 Edge-AI-Setup-en" src="https://github.com/user-attachments/assets/0aafeb6f-0699-4371-8d9d-f2d66cbf9d4b" />  
+<img width="500" height="282" alt="NX-4 3 Edge-AI-Setup-en" src="https://github.com/user-attachments/assets/22d07c73-d44f-40c7-8e75-52c8f960b293" />
 
 4.4. **On‑site real‑time AI highlight short videos**  
    - Watch the [On‑Site Real‑Time AI Tutorial](https://youtu.be/eJHyV13QBRU).  
@@ -78,3 +78,4 @@
   - Free for less than **200 LITE** per month  
   - **$9.99/month** for unlimited LITE  
 - **BLE Clicker** *(available for purchase at [Litemoment Store](http://webapp.litemoment.com) after login)*  
+
