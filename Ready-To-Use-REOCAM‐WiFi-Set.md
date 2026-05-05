@@ -1,8 +1,7 @@
 # REOCAM-WiFi (2025 Version of REOCAM)  
 
 
-* **Buy Here (login first): [https://webapp.litemoment.com/)**
-
+**Buy Link(login first): [https://webapp.litemoment.com/](https://webapp.litemoment.com/)**
 
 
 ## Overview  
