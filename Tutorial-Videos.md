@@ -1,91 +1,80 @@
+### Developed by amateur football enthusiasts, for football lovers. Yes, you read that right: assemble your own camera, then use our free software – completely zero cost. We only charge when you decide to use our cloud service or purchase a pre‑assembled camera kit.
 
-# Howto Videos  :us: 
+## **Steps**  
 
-1 SD卡导入完整比赛视频
+1. Set up a tripod and camera on the field, turn on the power to start recording, then turn off after the match.  
+2. Use an Android phone or a Mac M‑series computer to read the camera’s SD card and generate the full match video. ([Tutorial 1](#tutorial-1-import-full-match-video-from-sd-card))  
+   - **Optional**: Mac M‑series computers can generate a free AI‑auto‑tracking version of the video. ([Tutorial 2](#tutorial-2-start-ai-task-on-mac-m-series))  
+   - **Optional**: Record highlight moments (Clicker) during the match to create short clips afterwards. ([Tutorial 3](#tutorial-3-match-highlight-marking-and-short-video-clipping))  
+   - **Optional**: Record highlight moments (Agent) during the match to send short videos in real time to a Telegram channel. ([Tutorial 4.1](#tutorial-4-real-time-short-videos-to-telegram-and-on-site-ai-short-videos), [4.2](#tutorial-4-real-time-short-videos-to-telegram-and-on-site-ai-short-videos))  
+   - **Optional**: On‑site real‑time AI short videos (Edge AI). ([Tutorial 4.3](#tutorial-4-real-time-short-videos-to-telegram-and-on-site-ai-short-videos), [4.4](#tutorial-4-real-time-short-videos-to-telegram-and-on-site-ai-short-videos))  
 
-2 电脑AI任务启动
+<img width="500" alt="REOCAM-Assembled-en" src="https://github.com/user-attachments/assets/d1698356-bd51-4497-8a93-64d246ed7c3a" />
+<img width="500" alt="REOCAM-Setup" src="https://github.com/user-attachments/assets/9a6f50ec-2f7f-46b1-81d6-40194c11e0a9" />
 
-3 赛事高光标记与短视频截出
+---
 
-4.1 设置电报频道
+# **Tutorial 1: Import Full Match Video from SD Card**  
 
-4.2 如何从安卓手机发送实时高光短视频到电报频道
+**Remove the SD card from the camera**  
+   - Follow the [SD Card Import Guide](https://youtu.be/GRJGyM7EWxI) to import the full match video.  
 
-4.3 赛场实时AI设置
+## **Required Equipment**  
 
-4.4 赛场实时发送实时AI版高光短视频到电报频道
+- **OTG USB SD Card Reader** *(see [Shopping List](https://github.com/litemoment/litemoment-scripts/wiki/DIY-Panoramic-Action-Camera))*  
 
+---
 
-# Check list for video recording
-* **Use >13feet (4 meters) tripod**
-* **Avoid back light**
-* **Avoid dim light (Litemoment can enhance brightness automatically)**
+# **Tutorial 2: Start AI Task on Mac M‑Series**  
 
+**Select a panoramic video, add it to the AI task queue, and start the AI processing**  
+   - Watch the [AI Task Startup Tutorial](https://youtu.be/KmrUco_XFsQ).  
 
-## AI
-   - [AI short highlight video for REOCAM](https://youtu.be/vBqRDg7l8Tw)
-   - [AI full game video for REOCAM](https://youtu.be/gRmlKLnuJu8)
-   - [Ken Burns Effect by hand](https://youtu.be/fZKtkWqNIkA)
-   - [Reset Cache for disk space](https://youtu.be/X-2OfdwJZNU)
+---
+# **Tutorial 3: Match Highlight Marking and Short Video Clipping**  
 
-## Lite Button Clicker Sync to App
-   - [Sync Lites](https://youtube.com/shorts/BjImLOEeMz4)
-   - [Mark highlights during match](https://youtu.be/N49k3tjBQno)
-   - [Login Account And Sync Cloud Lites](https://youtu.be/gF1yD-3Hxtw)
+**Mark highlight moments during the match – after the game, clip all highlight short videos with one click**  
+   - Watch the [Match Highlight Marking & Short Video Clipping Tutorial](https://youtu.be/YRUNLuGmjso).  
 
-## Reolink Panoramic Camera: REOCAM
-   - [Set Camera Time by Ethernet cable](https://youtu.be/QGvY1PaJ9WU)
-   - [Reolink requires FAT32 Format SD Card - Mac](https://youtu.be/kmhtmoG31_s)
-   - [Add REOCAM SD Card and New Project](https://youtu.be/zf38OuQJCSM)
-   - [REOCAM output resolution](https://youtu.be/QlAtRkAUlsg)
-   - [Link: FAT32 Format SD Card 32G - Win](https://support.reolink.com/hc/en-us/articles/22566454818585-How-to-Format-a-microSD-card-on-PC/)
-   - [Link: FAT32 Format SD Card >64G diskgenius - Win](https://www.diskgenius.com/resource/how-to-format-sd-card-to-fat32.html)
-<!--
-   - [Rename SD Card and New Project for REOCAM](https://youtu.be/mJUMgQ-0Ie8)
-   - [Add Reolink SD Card](https://youtu.be/jhTeQq_4ajs)
-   - [Record Audio Time](https://youtu.be/DPde85elbIo)
-   - [Sync Audio Time](https://youtu.be/w5t0ZEW4Z0I)
--->
+---
+# **Tutorial 4: Real‑Time Short Videos to Telegram and On‑Site AI Short Videos**  
 
-![REOCAM-Assembled-en](https://github.com/user-attachments/assets/d1698356-bd51-4497-8a93-64d246ed7c3a)
-![REOCAM-Setup](https://github.com/user-attachments/assets/9a6f50ec-2f7f-46b1-81d6-40194c11e0a9)
+4.1. **Set up a Telegram channel**  
+   - Watch the [Telegram Channel Setup Tutorial](https://youtube.com/shorts/i6JbFEJxCu8).  
 
-## Litemoment Mobile App
-   - [App REOCAM SD import](https://youtube.com/shorts/swVNT8CNzVw)
-   - [App quick trim](https://youtu.be/PW6tjmkgbrs)
-   - [App add cloud lite without BLE Clicker](https://youtu.be/BDI8c4pcJDw)
-   - [App Slowmo - Quick Trim](https://youtube.com/shorts/nJCmxoPE2yo)
-   - [App Annotation Samsung SPen](https://youtu.be/0xrALgVydoQ)
-   - [App Moon Batch Trim](https://youtu.be/1fzZicFlYzo)
-   - [App SD Card recordings segmentation](https://youtube.com/shorts/rwslibIxMTc?feature=share)
-   - [YouTube 4k and pinch zoom to view details](https://www.youtube.com/watch?v=6iGJ1UGkrvk?feature=share)
-<!--
-   - [Action Camera Long Recording and Click Lites Button](https://youtu.be/shwZkDVd3Sw)
-   - [Sun icon - Quick Trim Highlights](https://youtu.be/CpqWwkGFoWk)
-   - [Scan QR Sync to Desktop](https://youtube.com/shorts/Cd48jQBnl2g?feature=share)
-   - [App Play Audio Time and Show Screen Clock](https://youtube.com/shorts/Qrf3gmAp0Yw?feature=share)
--->
+4.2. **How to send real‑time highlight short videos from an Android phone to a Telegram channel**  
+   - Watch the [Android Real‑Time Highlight Short Video Tutorial](https://youtu.be/S8f4X4XPAZU).  
 
-## Use SD Card with Litemoment Desktop Software
-   - [Add REOCAM SD Card and New Project](https://youtu.be/zf38OuQJCSM)
-   - [Change SD Card for GoPro](https://youtu.be/ytDlG6aYnz4)
+4.3. **On‑site real‑time AI setup requires the following equipment at the match venue**  
+<img width="500" height="282" alt="NX-4 3 Edge-AI-Setup-en" src="https://github.com/user-attachments/assets/0aafeb6f-0699-4371-8d9d-f2d66cbf9d4b" />  
 
-## Litemoment Desktop Software
-   - [Switch Edit Modes](https://youtu.be/PUI1Ay-57D0)
-   - [Highlight and Tags Edit](https://youtu.be/uMtuQ7L6-I8)
-   - [Edit Local Video](https://youtu.be/LVc_jkiCwAY)
-   - [Desktop SD Card recordings segmentation](https://youtu.be/7Dre9neIWuU)
-   - [Matrix Speed Change Effect](https://youtu.be/ggtsPn7TbTs)
-<!--
-   - [Software Installation](https://youtu.be/q_z19-yzgpg)
-   - [Login Account And Sync Cloud Lites](https://youtu.be/G8eNWVP6DCI)
-   - [Switch Edit Modes](https://youtu.be/k26cHw9ru_I)
-   - [Highlight and Tags Edit](https://youtu.be/CXlAO9p3sLY)
-   - [Quick Trim Short Video](https://youtu.be/g2HtR9LAuxY)
-   - [Quick Multiple Lites Montage](https://youtu.be/_BDfAwmunNU)
-   - [Slomo Montage](https://youtu.be/MvvoDO6mL2o)
-   - [Open Local Video](https://youtu.be/k1GoDr8RMVI)
-   - [Sync Time by Screen Clock](https://youtu.be/hoa-aiBhIgU)
-   - [Ken Burns Effect by hand](https://youtu.be/IEv6Ekojj8g)
--->
+4.4. **On‑site real‑time AI highlight short videos**  
+   - Watch the [On‑Site Real‑Time AI Tutorial](https://youtu.be/eJHyV13QBRU).  
 
+---
+
+## **Tips**  
+
+- **Improve recording video quality**  
+  - Use a tripod higher than 4 meters.  
+  - Avoid shooting against the light.  
+  - Avoid shooting in low light.  
+  - Shooting in extreme weather. [[Extreme Weather (EN)]]  
+
+- **Need to record multiple matches?**  
+  - Swap SD cards to speed up video processing: [SD Card Formatting Method](https://www.youtube.com/watch?v=kmhtmoG31_s).  
+  - Turn off the power bank between matches to ensure each recording is saved as a separate file.  
+
+- **Storage considerations**  
+  - **2 hours** of recording requires about **8GB** of storage – manage your phone’s storage accordingly.  
+
+## **Resources**  
+
+- **Free software download** *([Google Drive](https://drive.google.com/drive/folders/1q15jPjHqJDewKJysHCkWXhApAz6laicV?usp=sharing))*  
+- **OTG USB SD Card Reader** *(see [Shopping List](https://github.com/litemoment/litemoment-scripts/wiki/DIY-Panoramic-Action-Camera))*  
+- **Reolink Official App**  
+- **Litemoment Account** *(register at [Litemoment WebApp](http://webapp.litemoment.com))*  
+- **Cloud service subscription**:  
+  - Free for less than **200 LITE** per month  
+  - **$9.99/month** for unlimited LITE  
+- **BLE Clicker** *(available for purchase at [Litemoment Store](http://webapp.litemoment.com) after login)*  
