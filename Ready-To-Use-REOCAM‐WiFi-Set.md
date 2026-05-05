@@ -4,6 +4,18 @@
 
 **REOCAM-WiFi** is a customized **Reolink Duo 2 WiFi** camera designed to function as a **sports AI camera** for automated video recording and highlight extraction.  
 
+reocam duo2 wifi with 128G sd card, antenna
+
+quick release 2 angles
+
+powerbank strape mount
+
+5-12 converter
+
+Quickstart card
+
+Case
+
 ## Usage  
 
 ### 1. Preparation  
