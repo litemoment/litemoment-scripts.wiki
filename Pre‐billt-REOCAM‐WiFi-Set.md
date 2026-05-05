@@ -17,3 +17,7 @@
 * Carry Case
 
 * Quickstart card
+
+## Next Step
+* You will need a SD card reader, see shopping list for recommendations
+* Before using agent mode, you will need to configure phone 5G hotspot to use the camera
