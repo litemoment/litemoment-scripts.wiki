@@ -2,39 +2,40 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
 
 # Shopping List for Your Own Panoramic Action Camera
 
-1. **REOLINK 4K DUO 2 POE or WiFi**
-   - [Reolink website](https://reolink.com/product/reolink-duo-wifi/)
-   - [Amazon Link for making 2025 Version REOCAM-WiFi](https://www.amazon.com/REOLINK-Ultra-Wide-Detection-Waterproof-Duo/dp/B0B2P9GH3C/)
+1. **REOLINK 4K DUO 2 WiFi**
+   - [Reolink website Duo2 WiFi](https://reolink.com/product/reolink-duo-wifi/)
+   - [Amazon Link for Duo2 WiFi](https://www.amazon.com/REOLINK-Ultra-Wide-Detection-Waterproof-Duo/dp/B0B2P9GH3C/)
 
-2. **Power Bank 12V**
-   - [Amazon Link LiFePO4 12+hr recording time](https://www.amazon.com/dp/B0C657TPCN)
+2. **Any 12V Power Bank with 5.5x2.1 Male Connector or Adaptor**
+   - [Amazon Link LiFePO4 12+hr recording time](https://www.amazon.com/TalentCell-LiFePO4-LF4106-Rechargeable-Phosphate/dp/B09KCB11Z3/)
    - [Amazon Link Talentcell 8+hr recording time](https://www.amazon.com/gp/product/B00ME3ZH7C/)
-   - [Amazon Link Shanqiu 12+hr recording time](https://www.amazon.com/gp/product/B089SQFCBW/)
-
-3. **DC Connector**
    - [Amazon Link Coupler](https://www.amazon.com/gp/product/B081ZGSKYX/)
    - [Amazon Link 90 Degree Coupler](https://www.amazon.com/gp/product/B09573KNGW/)
+
+3. **Any Phone Power Bank with QC3.0 feature(you will need to purchase 5v to 12v converter from website)**
+   - [Amazon Link Fast Cgarging Powerbank](https://www.amazon.com/OHOVIV-Charger%EF%BC%8CFast-Charging-Portable-50000mAh/dp/B0F43Z98VS/)
+   - [Amazon Link SHARGE ICEMAG](https://www.amazon.com/sharge-Portable-Magnetic-10000mAh-Transparent/dp/B0FZ9ZMF3N/)
+   - [Amazon Link Solar Powerbank](https://www.amazon.com/dp/B07FDXDB3W)
 
 4. **Carry Case**
    - [Amazon Link](https://www.amazon.com/gp/product/B01M2YS8K6/)
 
-5. **Tripod**
+5. **Any Tripod taller than 13ft with 1/4-20 thread **
    - [Amazon NEEWER Link](https://www.amazon.com/Cushioned-Photography-Reversible-Mounting-Interface/dp/B0BTL5XYN6/?th=1)
-   - [Amazon Impact Link](https://www.amazon.com/gp/product/B06XGLP733/)
+   - [Amazon 15.ft Link](https://www.amazon.com/Kate-Heavy-Light-Stand-Tripod/dp/B0F8B71P6R/)
    - [BHPhoto Impact Link](https://www.bhphotovideo.com/c/product/1273390-REG/impact_ls_13hbi_heavy_duty_light_stand.html)
 
 6. **SD Card and Reader**
-   - [Amazon Link](https://www.amazon.com/gp/product/B0C1PT9XXS/)
-   - [Amazon Link](https://www.amazon.com/Anker-Reader-PowerExpand-Memory-Connectors/dp/B08VDWFSSX/)
+   - [Amazon Link SD Card](https://www.amazon.com/gp/product/B0C1PT9XXS/)
+   - [Amazon Link SD Reader](https://www.amazon.com/Anker-Reader-PowerExpand-Memory-Connectors/dp/B08VDWFSSX/)
 
 7. **(Optional) REOCAM Powerbank Adapter Straps**
-   - [Amazon Link](https://www.amazon.com/dp/B097BG9Q9F)
+   - [Amazon Link elastic straps](https://www.amazon.com/dp/B097BG9Q9F)
+   - [Amazon Link nylon DIY straps](https://www.amazon.com/TPSUIPA-Plastic-Adjustable-Reusable-Organization/dp/B0GCJNZCTT/)
 
 8. **(Optional) Android REOCAM time sync - Type C to Ethernet Adapter**
    - [Amazon Link](https://www.amazon.com/gp/product/B0C3GHBLB6/)
 
-
-Make sure to check the specifications and compatibility of each item before making a purchase. Enjoy capturing your sports adventures in stunning 4K!
 
 # Configuring Your Reolink for Action SD Recording Mode
 
