@@ -1,5 +1,10 @@
 # REOCAM-WiFi (2025 Version of REOCAM)  
 
+
+* **Buy Here (login first): [https://webapp.litemoment.com/)**
+
+
+
 ## Overview  
 
 **REOCAM-WiFi** is a customized **Reolink Duo 2 WiFi** camera designed to function as a **sports AI camera** for automated video recording and highlight extraction.  
