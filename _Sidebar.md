@@ -6,6 +6,6 @@
 - [[Live Streaming (Work In Progress)]]
 
 ***
-
+- [[快速上手教程]]
 - [[Tutorial Videos]]
 - [[Ready To Use REOCAM‐WiFi Set]]
