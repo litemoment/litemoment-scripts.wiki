@@ -4,7 +4,7 @@
 * **Bring Spare Quick Release (Free Download 3D Models)**
 
 ***
-# It happens! Click to watch
+# It happens and game continue! Click to watch
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/YndYpbqx1eU/0.jpg)](https://youtu.be/YndYpbqx1eU "It Happens")
 
