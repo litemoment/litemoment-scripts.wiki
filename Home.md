@@ -1,4 +1,4 @@
-# Welcome to the Free veo alternative
+# Welcome to free veo alternative
 
 # Watch litemoment videos
 * **Telegram Channel (realtime short videos): [https://t.me/s/litemoment/](https://t.me/s/litemoment/)**
