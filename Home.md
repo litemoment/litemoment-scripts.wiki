@@ -1,7 +1,7 @@
 # Welcome to free veo alternative
 
 # Watch litemoment videos
-* **Telegram Channel (realtime short videos): [https://t.me/s/litemoment/](https://t.me/s/litemoment/)**
+* **Telegram Channel "Football Village"(realtime short videos): [https://t.me/s/litemoment/](https://t.me/s/litemoment/)**
 <img width="270" height="518" alt="Weixin Image_20260427133358_32_43" src="https://github.com/user-attachments/assets/fb2ad716-7aae-44a1-a5a1-d199e1d48047" />
 
 * **Youtube Channel [Full game AI and panoramic videos](https://www.youtube.com/channel/UCYEZ85CPrQ96cJsLxBNjiVw)**
