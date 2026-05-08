@@ -6,4 +6,4 @@
 > - [[Extreme Weather (EN)]]
 > - [[Extreme Weather (ES)]]
 ***
-- **[[Pre‐billt REOCAM‐WiFi Set]]**
+- **[[REOCAM‐WiFi Pre‑assembled Kit]]**
