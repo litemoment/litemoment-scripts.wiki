@@ -12,9 +12,11 @@
 
 * powerbank strape mount
 
-* 5-12 converter
+* 5-12 Converter
 
 * Carry Case
+
+* 12v Indoor Power Adapter
 
 * Quickstart card
 
