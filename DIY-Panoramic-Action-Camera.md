@@ -36,11 +36,10 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
 8. **(Optional) Android REOCAM time sync - Type C to Ethernet Adapter**
    - [Amazon Link](https://www.amazon.com/gp/product/B0C3GHBLB6/)
 
-10. **(Optional) Tripod ball head with quick release plate**
-   - [Amazon Link](https://www.amazon.com/gp/product/B08L9QJWSQ/ref=ox_sc_act_title_1?smid=AZFY4CTNEDLZX&th=1)
+9. **(Optional) Collapsible Foldable Sports Wagon**
+   - [Amazon Link](https://www.amazon.com/dp/B0DR8GVKY5?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1)
 
-11. **(Optional) Tripod ball head**
-   - [Amazon Link](https://www.amazon.com/gp/product/B09NJJ2DKM/ref=ox_sc_act_title_2?smid=A17QBZVUKPDUQT&th=1)
+
 
 
 
