@@ -39,8 +39,9 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
 9. **(Optional) Collapsible Foldable Sports Wagon**
    - [Amazon Link](https://www.amazon.com/dp/B0DR8GVKY5?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1)
 
-
-
+10. **(Optional) Tripod ball head**
+   - [Amazon Link](https://www.amazon.com/gp/product/B09NJJ2DKM/ref=ox_sc_act_title_2?smid=A17QBZVUKPDUQT&th=1)
+   - [Amazon Link, with quick release plate](https://www.amazon.com/gp/product/B08L9QJWSQ/ref=ox_sc_act_title_1?smid=AZFY4CTNEDLZX&th=1)
 
 
 # Follow these steps to set up your Reolink camera for recording:
