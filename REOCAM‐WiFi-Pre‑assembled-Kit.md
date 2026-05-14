@@ -26,17 +26,17 @@
 >   - **Less than 200 LITE** per month free  
 >   - **$9.99/month** unlimited LITE  
 
-- **🔭🔭 BLE Agent Long‑Range Remote Button** – long‑range signal covers entire field, real‑time operation. Two units.  
-  👉 [Buy Now](https://buy.stripe.com/your_long_range_remote_button_link)
+- **🔭🔭 BLE Agent Long‑Range Remote Button** – long‑rang covers entire field, real‑time operation. Two units.  
+  👉 [Buy Now](https://buy.stripe.com/bJe7sM3Hz60Cc023D42kw03)
 
-- **🔭 BLE Agent Long‑Range Remote Button** – long‑range signal covers entire field, real‑time operation. One unit.  
-  👉 [Buy Now](https://buy.stripe.com/your_long_range_remote_button_link)
+- **🔭 BLE Agent Long‑Range Remote Button** – long‑range covers entire field, real‑time operation. One unit.  
+  👉 [Buy Now](https://buy.stripe.com/28E5kEa5X0Gi7JM0qS2kw04)
 
-- **🔘 BLE Clicker Remote Button** – portable, offline operation, no distance limit.  
-  👉 [Buy Now](https://buy.stripe.com/your_remote_button_link)
+- **🔘 BLE Clicker Remote Button** – wearable, offline operation, no distance limit.  
+  👉 [Buy Now](https://buy.stripe.com/bJe9AU5PH0Gic02ddE2kw02)
 
 - **🔌 5-12V Power Converter** – QC3.0 power bank input, 12V output.  
-  👉 [Buy Now](https://buy.stripe.com/your_power_converter_link)
+  👉 [Buy Now](https://buy.stripe.com/4gM00ka5XfBc4xAb5w2kw01)
 
 ## Next Step
 * You will need a SD card reader, see shopping list for recommendations
