@@ -38,6 +38,12 @@
 - **🔌 5-12V Power Converter** – QC3.0 power bank input, 12V output.  
   👉 [Buy Now](https://buy.stripe.com/4gM00ka5XfBc4xAb5w2kw01)
 
+- **🔧 Quick Release Mount** – easily attach/detach your camera.  
+  👉 [Buy Now](https://buy.stripe.com/cNi4gA0vnex84xA6Pg2kw05)
+
+- **🔋 Powerbank Mount** – secure holder for QC3.0 power banks.  
+  👉 [Buy Now](https://buy.stripe.com/4gMcN67XPfBc8NQ6Pg2kw06)
+
 ## Next Step
 * You will need a SD card reader, see shopping list for recommendations
 * Before using agent mode, you will need to configure phone 5G hotspot to use the camera
