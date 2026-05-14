@@ -1,6 +1,6 @@
 ## What's included  
 
-* reocam duo2 wifi with 128G sd card, antenna
+* REOCAM Duo 2 wifi with 128G sd card, antenna
 
 * quick release 2 angles
 
