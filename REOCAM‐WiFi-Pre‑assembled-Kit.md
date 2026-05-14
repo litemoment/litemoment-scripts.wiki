@@ -1,5 +1,3 @@
-# REOCAM-WiFi Pre‑assembled Kit (Page Under Construction)
-
 ## What's included  
 
 * reocam duo2 wifi with 128G sd card, antenna
