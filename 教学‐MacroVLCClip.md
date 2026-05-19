@@ -97,6 +97,8 @@ end run
 
 6. 按 `⌘ + S` 保存，命名为 **`MacroVLCClip`**
 
+<img width="600" alt="1 Automator-Setup" src="https://github.com/user-attachments/assets/767be002-a1b5-42dc-bc85-c2fc3186e098" />
+
 ---
 
 ### 步骤 4：绑定全局热键
