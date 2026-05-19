@@ -19,6 +19,15 @@
 
 ## 📦 准备工作
 
+### 0. 安装 VLC（必需）
+MacroVLCClip 依赖 VLC 播放器来获取当前播放的视频信息。  
+- 前往 [VLC 官网](https://www.videolan.org/vlc/) 下载 macOS 版本  
+- 或者使用 Homebrew 安装：
+  ```bash
+  brew install --cask vlc
+  ```
+- 安装后，**至少运行一次 VLC** 并播放任意本地视频，确保 VLC 能正常访问。
+
 ### 1. 安装 FFmpeg（必需）
 打开 **终端 (Terminal)**，运行：
 ```bash
