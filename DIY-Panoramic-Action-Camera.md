@@ -44,6 +44,12 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
    - [Amazon Link](https://www.amazon.com/gp/product/B09NJJ2DKM/ref=ox_sc_act_title_2?smid=A17QBZVUKPDUQT&th=1)
    - [Amazon Link, with quick release plate](https://www.amazon.com/gp/product/B08L9QJWSQ/ref=ox_sc_act_title_1?smid=AZFY4CTNEDLZX&th=1)
 
+11. **Macro Keyboard**
+   - [2 Keys](https://www.amazon.com/dp/B09NC86LD7)
+   - [6 Keys](https://www.amazon.com/dp/B0B7B4MP29)
+   - [Key Cap Solid Color](https://www.amazon.com/dp/B0CQ2Y15Y5)
+   - [Key Cap Color](https://www.amazon.com/dp/B00FZGETQA)
+
 
 # Follow these steps to set up your Reolink camera for recording:
 
