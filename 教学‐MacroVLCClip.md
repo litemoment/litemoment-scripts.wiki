@@ -27,13 +27,12 @@ brew install ffmpeg
 > 如果没有 `brew`，请先安装 [Homebrew](https://brew.sh/)。
 
 ### 2. 下载 MacroVLCClip 脚本
-从 GitHub 仓库下载两个文件：
+从 GitHub 仓库下载文件：
 - `vlc-clip.scpt` → 核心截取逻辑
-- `MacroVLCClip.workflow` → Automator 快速操作（或自己手动创建）
 
 **仓库地址**：[https://github.com/你的用户名/MacroVLCClip](https://github.com/你的用户名/MacroVLCClip) （请替换为实际链接）
 
-> 你也可以手动创建脚本，把下面的代码复制进去。
+> 你需要按照步骤3手动创建`MacroVLCClip.workflow` → Automator 快速操作脚本，把下面的代码复制进去。
 
 ---
 
