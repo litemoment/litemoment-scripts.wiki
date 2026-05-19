@@ -39,7 +39,7 @@ brew install ffmpeg
 从 GitHub 仓库下载文件：
 - `vlc-clip.scpt` → 核心截取逻辑
 
-**仓库地址**：[https://github.com/你的用户名/MacroVLCClip](https://github.com/你的用户名/MacroVLCClip) （请替换为实际链接）
+**仓库地址**：[https://github.com/litemoment/litemoment-scripts/tree/main/MacroVLCClip](https://github.com/litemoment/litemoment-scripts/tree/main/MacroVLCClip)
 
 > 你需要按照步骤3手动创建`MacroVLCClip.workflow` → Automator 快速操作脚本，把下面的代码复制进去。
 
@@ -164,7 +164,7 @@ set outputDir to "/Users/你的用户名/Movies/Clips"
 
 ## 📥 开源与反馈
 
-- **GitHub 仓库**：[https://github.com/你的用户名/MacroVLCClip](https://github.com/你的用户名/MacroVLCClip)  
+- **GitHub 仓库**：[https://github.com/litemoment/litemoment-scripts/tree/main/MacroVLCClip](https://github.com/litemoment/litemoment-scripts/tree/main/MacroVLCClip)  
 - 欢迎提 Issue、PR，或分享你的改进版本。
 
 ---
