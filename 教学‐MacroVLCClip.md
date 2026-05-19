@@ -116,6 +116,8 @@ end run
 
 ## 🎯 如何使用
 
+<img width="262" height="260" alt="3 Allow-Permission" src="https://github.com/user-attachments/assets/a0e17236-8800-4e0e-b693-992ede13ec29" />
+
 1. 打开 **VLC**，播放任意视频  
 2. 当你看到一个精彩画面时，**按下刚刚设置的热键**（例如 ⌃⇧⌘L）  
 3. 系统会：
