@@ -3,7 +3,7 @@
 > - [[3D Print REOCAM Tripod Quick Release]]
 - **[[Tutorial Videos]]**
 > - [[快速上手教程]]
-> - [[Tutorial‐MacroVLCClip (EN)]]
+> - [[教学‐MacroVLCClip]]
 > - [[Extreme Weather (EN)]]
 > - [[Extreme Weather (ES)]]
 ***
