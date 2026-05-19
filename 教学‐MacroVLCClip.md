@@ -110,6 +110,8 @@ end run
 
 > 💡 重复以上步骤，为宏键盘不同键值热键设定多种类型及时长的短视频输出。
 
+<img width="400" alt="2 Keyboard-Shortcuts" src="https://github.com/user-attachments/assets/7ae1ba66-362a-474d-88a0-84500a2d2de1" />
+
 ---
 
 ## 🎯 如何使用
