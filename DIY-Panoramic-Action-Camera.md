@@ -92,7 +92,7 @@ Before using REOCAM-WiFi, set up your mobile hotspot and connect the camera:
    - increase 10-20% brightness
    - increase 5-10% contrast
 
-7. **Network-Server Settings:**
+7. **Network-Advanced-Server Settings:**
    - Enable: RTMP,RTSP,HTTP,HTTPS
 
 8. **Mac Disk Utility Format:**
@@ -112,12 +112,13 @@ Before using REOCAM-WiFi, set up your mobile hotspot and connect the camera:
 
 Ensure you review the provided pictures for accurate configuration. Following these steps will optimize your Reolink camera for action SD recording.
 
-![Screenshot_20231026_211318_Reolink](https://github.com/litemoment/litemoment-scripts/assets/1862669/9fe9cd35-7b9c-4a73-9c76-10d307e00d03)
+<img width="600" alt="Schedule-Disable" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/26c4141e-8bfe-41be-a56a-9b6d22c2b473" />
 
-![Screenshot_20231026_205628_Reolink](https://github.com/litemoment/litemoment-scripts/assets/1862669/26c4141e-8bfe-41be-a56a-9b6d22c2b473)
+<img width="600" alt="Schedule-Enable" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/e34e9012-9ad9-4b35-aa3a-f70b9c4ec196" />
 
-![Screenshot_20231026_205619_Reolink](https://github.com/litemoment/litemoment-scripts/assets/1862669/e34e9012-9ad9-4b35-aa3a-f70b9c4ec196)
+<img width="600" alt="Audio" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/9fe9cd35-7b9c-4a73-9c76-10d307e00d03" />
 
-![WechatIMG94](https://github.com/litemoment/litemoment-scripts/assets/1862669/93249cae-3aba-4db2-91f4-03008b1b11b4)
+<img width="600" alt="server-settings" src="https://github.com/user-attachments/assets/39f0772d-4216-4adc-a0e1-79487675e220" />
 
+<img width="600" alt="Display" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/93249cae-3aba-4db2-91f4-03008b1b11b4" />
 
