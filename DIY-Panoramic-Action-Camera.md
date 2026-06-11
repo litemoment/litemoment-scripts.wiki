@@ -110,6 +110,11 @@ Before using REOCAM-WiFi, set up your mobile hotspot and connect the camera:
    - Create a camera with the type "reolink_duo2"
    - More details in video tutorial
 
+12. **Network-WiFi Settings (required for agent mode), connect to your phone/mobile hotspot:**
+   - SSID: reocam-wifi
+   - Password: litemoment.com
+
+
 Ensure you review the provided pictures for accurate configuration. Following these steps will optimize your Reolink camera for action SD recording.
 
 <img width="600" alt="Schedule-Disable" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/26c4141e-8bfe-41be-a56a-9b6d22c2b473" />
@@ -122,3 +127,4 @@ Ensure you review the provided pictures for accurate configuration. Following th
 
 <img width="600" alt="Display" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/93249cae-3aba-4db2-91f4-03008b1b11b4" />
 
+<img width="600" alt="reocam-wifi" src="https://github.com/user-attachments/assets/9f7fa9e5-edcc-4bdf-ba81-a5122155237f" />
