@@ -63,7 +63,5 @@ eventType=LITE&eventTS=0&devTS=0&devSN=FLIC0313&batLevel=0&evtSource=0&evtCount=
 - [Flic Start Guide](https://flic.io/start)
 - [SIGNL4 Flic Integration](https://docs.signl4.com/integrations/flic/flic.html)
 
-![Screenshot_20230313-111700](https://github.com/litemoment/litemoment-scripts/assets/1862669/86218dd1-7bdd-4a9b-bc2c-2da662e93f7b)
-
-
+<img width="800" alt="Flic config" src="https://github.com/litemoment/litemoment-scripts/assets/1862669/86218dd1-7bdd-4a9b-bc2c-2da662e93f7b" />
 
