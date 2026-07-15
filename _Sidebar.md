@@ -6,6 +6,7 @@
 > - [[Win Litemoment NX 安装说明]]
 > - [[Win Litemoment NX Installation Guide]]
 > - [[Wearable Highlight Clickers]]
+> - [[Wearable Highlight Clickers (EN)]]
 > - [[教学‐MacroVLCClip]]
 > - [[Extreme Weather (EN)]]
 > - [[Extreme Weather (ES)]]
