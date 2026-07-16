@@ -12,4 +12,5 @@
 > - [[Extreme Weather (ES)]]
 ***
 **Buy Links:**
+- etsy: https://www.etsy.com/listing/4538998652/litemoment-reocam-2-wifi-edition-kit
 - **[[REOCAM‐WiFi Pre‑assembled Kit]]**
