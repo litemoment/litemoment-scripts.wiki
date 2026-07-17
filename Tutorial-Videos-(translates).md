@@ -10,10 +10,10 @@ Please find your preferred language in the table below and click the link to wat
 
 | Language | Flag | YouTube Playlist Link |
 | :--- | :---: | :--- |
-| **Spanish** | :es: | [👉 Watch Spanish Playlist](https://www.youtube.com/playlist?list=PLV1jjSrIcOHw) |
+| **Spanish** | :es: | [👉 Watch Spanish Playlist](https://www.youtube.com/playlist?list=PLIi3tM324lhY) |
 | **Portuguese** | 🇵🇹  🇧🇷  | [👉 Watch Portuguese Playlist](https://www.youtube.com/playlist?list=PLfL-zMxoBN8I) |
 | **Italian** | :it: | [👉 Watch Italian Playlist](https://www.youtube.com/playlist?list=PLDACGjrkieR8) |
-| **Greek** | 🇬🇷  | [👉 Watch Greek Playlist](https://www.youtube.com/playlist?list=PLKy3OAQHSlKk_) |
+| **Greek** | 🇬🇷  | [👉 Watch Greek Playlist](https://www.youtube.com/playlist?list=PLKy3OAQHSlKk) |
 
 ---
 
