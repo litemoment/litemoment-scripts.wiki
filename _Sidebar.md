@@ -5,11 +5,15 @@
 > - [[Win Litemoment NX Installation Guide]]
 > - [[Wearable Highlight Clickers (EN)]]
 > - [[Extreme Weather (EN)]]
+
+- **[[Tutorial Videos (ES)]]:es:**
+> - [[Extreme Weather (ES)]]
+
 - **[[快速上手教程]]:cn:**
 > - [[Win Litemoment NX 安装说明]]
 > - [[可穿戴高光按钮]]
 > - [[教学‐MacroVLCClip]]
-> - [[Extreme Weather (ES)]]
+
 ***
 **Buy Links:**
 - etsy: https://www.etsy.com/listing/4538998652/litemoment-reocam-2-wifi-edition-kit
