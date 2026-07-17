@@ -17,7 +17,7 @@
 # **Tutorial 1: Import Full Match Video from SD Card**  
 
 **Remove the SD card from the camera**  
-   - Follow the [SD Card Import Guide](https://youtu.be/GRJGyM7EWxI) to import the full match video.  
+   - Follow the [SD Card Import Guide](https://youtu.be/iOKbwJP9CoU) to import the full match video.  
 
 ## **Required Equipment**  
 
@@ -28,13 +28,13 @@
 # **Tutorial 2: Start AI Task on Mac M‑Series**  
 
 **Select a panoramic video, add it to the AI task queue, and start the AI processing**  
-   - Watch the [AI Task Startup Tutorial](https://youtu.be/KmrUco_XFsQ).  
+   - Watch the [AI Task Startup Tutorial](https://youtu.be/B9qJTFOQtdI).  
 
 ---
 # **Tutorial 3: Match Highlight Marking and Short Video Clipping**  
 
 **Mark highlight moments during the match – after the game, clip all highlight short videos with one click**  
-   - Watch the [Match Highlight Marking & Short Video Clipping Tutorial](https://youtu.be/YRUNLuGmjso).  
+   - Watch the [Match Highlight Marking & Short Video Clipping Tutorial](https://youtu.be/_wgvUMUrqW8).  
 
 ---
 # **Tutorial 4: Real‑Time Short Videos to Telegram and On‑Site AI Short Videos**  
@@ -43,13 +43,13 @@
    - Watch the [Telegram Channel Setup Tutorial](https://youtube.com/shorts/i6JbFEJxCu8).  
 
 4.2. **How to send real‑time highlight short videos from an Android phone to a Telegram channel**  
-   - Watch the [Android Real‑Time Highlight Short Video Tutorial](https://youtu.be/S8f4X4XPAZU).  
+   - Watch the [Android Real‑Time Highlight Short Video Tutorial](https://youtu.be/m_L597gV0qA).  
 
 4.3. **On‑site real‑time AI setup requires the following equipment at the match venue**  
 <img width="500" height="282" alt="NX-4 3 Edge-AI-Setup-en" src="https://github.com/user-attachments/assets/22d07c73-d44f-40c7-8e75-52c8f960b293" />
 
 4.4. **On‑site real‑time AI highlight short videos**  
-   - Watch the [On‑Site Real‑Time AI Tutorial](https://youtu.be/eJHyV13QBRU).  
+   - Watch the [On‑Site Real‑Time AI Tutorial](https://youtu.be/tHKd6SmnBpY).  
 
 ---
 
