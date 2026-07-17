@@ -1,7 +1,7 @@
 - **[[Home]]**
 - **[[DIY Panoramic Action Camera]]**
 > - [[3D Print REOCAM Tripod Quick Release]]
-- **[[Tutorial Videos]]**
+- **[[Tutorial Videos]]:us:**
 > - [[快速上手教程]]
 > - [[Win Litemoment NX 安装说明]]
 > - [[Win Litemoment NX Installation Guide]]
