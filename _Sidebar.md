@@ -6,7 +6,7 @@
 > - [[Wearable Highlight Clickers (EN)]]
 > - [[Extreme Weather (EN)]]
 
-- **[[Tutorial Videos (ES)]]:es:**
+- **[[Tutorial Videos (translates)]]:es:🇧🇷 🇵🇹:it:🇬🇷**
 > - [[Extreme Weather (ES)]]
 
 - **[[快速上手教程]]:cn:**
