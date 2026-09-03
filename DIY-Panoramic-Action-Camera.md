@@ -13,7 +13,7 @@ Repurpose the Reolink CCTV camera for sports recording in 4K
    - [Amazon Link 90 Degree Coupler](https://www.amazon.com/gp/product/B09573KNGW/)
 
 3. **Any Phone Power Bank with QC3.0 feature(you will need to purchase 5v to 12v converter from website)**
-   - [Amazon Link Fast Cgarging Powerbank](https://www.amazon.com/OHOVIV-Charger%EF%BC%8CFast-Charging-Portable-50000mAh/dp/B0F43Z98VS/)
+   - [Amazon Link Fast Charging Powerbank](https://www.amazon.com/OHOVIV-Charger%EF%BC%8CFast-Charging-Portable-50000mAh/dp/B0F43Z98VS/)
    - [Amazon Link SHARGE ICEMAG](https://www.amazon.com/sharge-Portable-Magnetic-10000mAh-Transparent/dp/B0FZ9ZMF3N/)
    - [Amazon Link Solar Powerbank](https://www.amazon.com/dp/B07FDXDB3W)
    - [Amazon Link Solar Powerbank With Cable](https://www.amazon.com/dp/B0GS34WY8N?ref=ppx_yo2ov_dt_b_fed_asin_title)
